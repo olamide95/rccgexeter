@@ -2,6 +2,7 @@ import { getContent } from "@/lib/content";
 import PageHero from "@/components/PageHero";
 import Player from "@/components/Player";
 import { SermonRow, FeatureCard } from "@/components/Cards";
+import { Btn, Label, SectionHead } from "@/components/kit";
 
 export const metadata = { title: "Sermons — RCCG Glory of God Parish, Exeter" };
 
@@ -10,47 +11,44 @@ export default async function SermonsPage() {
   const latest = c.sermons[0];
   return (
     <>
-      <PageHero crumb="Sermons" heading="The Word, Whenever You Need It" image={c.media.sermonsHero}
+      <PageHero crumb="Sermons" heading="The word, *whenever you need it.*" image={c.media.sermonsHero}
         lede="Every message preached at Glory House, streamed live and kept for you to revisit." />
 
-      <section className="sec dark">
-        <div className="aurora" style={{ opacity: .45 }}><i className="b3" /></div>
-        <div className="wrap">
-          <Player image={c.media.sermonThumb} tag="Latest Message" href="/live"
-            style={{ maxWidth: 960, marginInline: "auto" }} />
+      <section className="bg-ink py-24 text-white md:py-28">
+        <div className="container-grid grid items-end gap-12 md:grid-cols-12">
+          <div className="md:col-span-8"><Player image={c.media.sermonThumb} tag="Latest message" href="/live" /></div>
           {latest && (
-            <div style={{ textAlign: "center", marginTop: "2rem" }} data-anim="up">
-              <h2 className="h-sec center" style={{ fontSize: "var(--t-xl)" }}>{latest.title}</h2>
-              <p style={{ marginTop: ".7rem", color: "var(--dim)", letterSpacing: ".08em", fontSize: "var(--t-sm)" }}>
-                {latest.speaker} &nbsp;•&nbsp; {latest.day} {latest.year}</p>
+            <div className="md:col-span-4" data-anim="">
+              <Label tone="bright">Latest message</Label>
+              <h2 className="t-display mt-5 text-[clamp(30px,3.4vw,48px)]">{latest.title}</h2>
+              <p className="mt-5 text-[15px] text-white/60">{latest.speaker} · {latest.day} {latest.year}</p>
+              <Btn href="/live" variant="gold" className="mt-8">Watch now</Btn>
             </div>
           )}
         </div>
       </section>
 
-      <section className="sec dark" style={{ paddingTop: 0 }}>
-        <div className="wrap">
-          <h2 className="h-sec" data-anim="up" style={{ fontSize: "var(--t-xl)" }}>Sermon Archive</h2>
-          <div style={{ marginTop: "1.8rem" }}>
+      <section className="bg-limestone py-24 md:py-32">
+        <div className="container-grid">
+          <SectionHead eyebrow="Archive" title="Every *message.*" />
+          <div className="mt-12 border-t border-rule">
             {c.sermons.map((s, i) => <SermonRow key={s.id} item={s} index={i} />)}
           </div>
         </div>
       </section>
 
-      <section className="sec cream">
-        <div className="wrap">
-          <div className="center-head" data-anim="up">
-            <p className="pill">From the parish</p>
-            <h2 className="h-sec center">Latest Writing</h2>
+      {c.blog?.length ? (
+        <section className="bg-chalk py-24 md:py-32">
+          <div className="container-grid">
+            <SectionHead eyebrow="From the parish" title="Latest *writing.*" />
+            <div className="mt-16 grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
+              {c.blog.map((b, i) => (
+                <FeatureCard key={b.slug} index={i} item={{ title: b.title, body: b.excerpt, tag: b.date, image: b.image, href: "/sermons" }} />
+              ))}
+            </div>
           </div>
-          <div className="fgrid">
-            {c.blog.map((b, i) => (
-              <FeatureCard key={b.slug} index={i}
-                item={{ title: b.title, body: b.excerpt, tag: b.date, image: b.image, href: "/sermons" }} />
-            ))}
-          </div>
-        </div>
-      </section>
+        </section>
+      ) : null}
     </>
   );
 }

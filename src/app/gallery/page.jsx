@@ -8,11 +8,10 @@ export default async function GalleryPage() {
   const c = await getContent();
   return (
     <>
-      <PageHero crumb="Gallery" heading="Life At Glory House" image={c.media.galleryHero}
+      <PageHero crumb="Gallery" heading="Life at *Glory House.*" image={c.media.galleryHero}
         lede="Sundays, conventions, outreach days and the ordinary moments in between." />
-      <section className="sec dark">
-        <div className="aurora" style={{ opacity: .4 }}><i className="b3" /></div>
-        <div className="wrap"><Gallery items={c.gallery} feature /></div>
+      <section className="bg-limestone py-20 md:py-28">
+        <div className="container-grid"><Gallery items={c.gallery} feature /></div>
       </section>
     </>
   );

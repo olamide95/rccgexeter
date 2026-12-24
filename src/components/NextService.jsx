@@ -64,15 +64,19 @@ export default function NextService({ site, variant = "bar" }) {
   if (variant === "plain") return <>{state.value}</>;
 
   return (
-    <div className="livebar fs dl4">
-      <div className="livebar-in">
-        <span className="livedot" />
-        <div>
-          <div className="lb">{state.label}</div>
-          <div className="lv">{state.value}</div>
+    <div className="border-b border-rule bg-chalk">
+      <div className="container-grid flex flex-col gap-4 py-6 md:flex-row md:items-center md:justify-between">
+        <div className="flex items-center gap-4">
+          <span className="relative flex size-3"><span className="absolute inline-flex size-full animate-ping rounded-full bg-gold-bright/70" /><span className="relative inline-flex size-3 rounded-full bg-gold-deep" /></span>
+          <div>
+            <p className="t-label text-gold">{state.label}</p>
+            <p className="t-title mt-1 text-[clamp(20px,2vw,26px)] text-ink">{state.value || "\u00a0"}</p>
+          </div>
         </div>
-        <div className="lp">{site?.venue}, {site?.address1}, {site?.address2} —{" "}
-          <a href={site?.mapsUrl} target="_blank" rel="noopener noreferrer">Get Directions</a></div>
+        <p className="text-[14.5px] text-graphite">
+          {site?.venue}, {site?.address1}, {site?.address2} —{" "}
+          <a className="link-rule font-[600] text-ink" href={site?.mapsUrl} target="_blank" rel="noopener noreferrer">Get directions</a>
+        </p>
       </div>
     </div>
   );

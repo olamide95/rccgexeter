@@ -1,72 +1,67 @@
 import { getContent } from "@/lib/content";
 import PageHero from "@/components/PageHero";
 import PrayerForm from "@/components/PrayerForm";
-import Icon from "@/components/Icon";
+import { Btn, Label } from "@/components/kit";
 
 export const metadata = { title: "Contact — RCCG Glory of God Parish, Exeter" };
 
 export default async function ContactPage() {
   const c = await getContent();
   const s = c.site;
+  const blocks = [
+    ["Visit us", <>{s.venue}<br />{s.address1}<br />{s.address2}</>],
+    ["Call us", <><a className="hover:text-gold" href={`tel:${s.prayerLineTel}`}>{s.prayerLine}</a> — 24/7 prayer line<br /><a className="hover:text-gold" href={`tel:${s.officeTel}`}>{s.office}</a> — parish office</>],
+    ["Service times", <>Sunday 10:00am<br />Wednesday 6:00pm<br />Doors open 30 minutes before</>],
+    ["Write to us", <a className="hover:text-gold" href={`mailto:${s.email}`}>{s.email}</a>],
+  ];
   return (
     <>
-      <PageHero crumb="Contact" heading="We Would Love To Hear From You" image={c.media.contactHero}
+      <PageHero crumb="Contact" heading="We would love *to hear from you.*" image={c.media.contactHero}
         lede="Prayer requests, first visits, joining a ministry or a question about giving — this reaches the right person." />
 
-      <section className="sec dark" style={{ paddingTop: "clamp(2.6rem,5vw,4rem)" }}>
-        <div className="wrap">
-          <div className="cstrip">
-            <div className="citem" data-anim="up">
-              <span className="ci"><Icon name="pin" /></span>
-              <div><h4>Visit Us</h4><p>{s.venue}<br />{s.address1}<br />{s.address2}</p></div>
+      <section className="bg-chalk">
+        <div className="container-grid grid sm:grid-cols-2 lg:grid-cols-4">
+          {blocks.map(([h, b], i) => (
+            <div key={h} data-anim="" style={{ transitionDelay: `${i * 0.06}s` }}
+              className="border-b border-rule py-10 pr-6 lg:border-b-0 lg:border-r lg:pl-8 lg:first:pl-0 lg:last:border-r-0">
+              <Label>{h}</Label>
+              <p className="mt-4 text-[16px] leading-[1.75] text-ink">{b}</p>
             </div>
-            <div className="citem" data-anim="up" style={{ transitionDelay: ".1s" }}>
-              <span className="ci"><Icon name="phone" /></span>
-              <div><h4>Call Us</h4>
-                <a href={`tel:${s.prayerLineTel}`}>{s.prayerLine} — 24/7 prayer line</a><br />
-                <a href={`tel:${s.officeTel}`}>{s.office} — parish office</a></div>
-            </div>
-            <div className="citem" data-anim="up" style={{ transitionDelay: ".2s" }}>
-              <span className="ci"><Icon name="mail" /></span>
-              <div><h4>Service Times</h4>
-                <p>Sunday 10:00am<br />Wednesday 6:00pm<br />Doors open 30 minutes before</p></div>
-            </div>
-          </div>
+          ))}
         </div>
       </section>
 
-      <section className="sec dark" style={{ paddingTop: 0 }}>
-        <div className="aurora" style={{ opacity: .4 }}><i className="b1" /></div>
-        <div className="wrap split">
-          <div data-anim="left">
-            <p className="pill">Send a message</p>
-            <h2 className="h-sec">We Reply <span className="it">Within 24 Hours</span></h2>
-            <p className="lede">Everything you write stays between you, the pastors and the prayer band.</p>
-            <div className="mapbox" style={{ marginTop: "2.4rem" }} data-anim="up">
-              <svg viewBox="0 0 640 400" role="img" aria-label="Map showing Glory House on Northernhay Street, Exeter">
-                <rect width="640" height="400" fill="#0B0E33" />
-                <g stroke="#2E3192" strokeWidth="16" fill="none" strokeLinecap="square" opacity=".9">
-                  <path d="M-20 130 H660" /><path d="M-20 300 H660" /><path d="M140 -20 V420" /><path d="M460 -20 V420" /></g>
-                <g stroke="#191052" strokeWidth="7" fill="none">
-                  <path d="M-20 215 H660" /><path d="M300 -20 V420" /><path d="M-20 55 H660" /><path d="M560 -20 V420" /></g>
-                <path d="M40 40 h150 v70 H40z" fill="#1C3A5E" opacity=".75" />
-                <path d="M400 310 h180 v80 H400z" fill="#1C3A5E" opacity=".75" />
-                <circle cx="300" cy="215" r="46" fill="#E8B44A" fillOpacity=".18">
+      <section className="bg-limestone py-24 md:py-32">
+        <div className="container-grid grid gap-14 md:grid-cols-12">
+          <div className="md:col-span-5" data-anim="">
+            <Label>Send a message</Label>
+            <h2 className="t-display mt-5 text-[clamp(32px,3.8vw,54px)] text-ink">We reply <em className="text-gold">within 24 hours.</em></h2>
+            <p className="t-lede mt-6 text-graphite">Everything you write stays between you, the pastors and the prayer band.</p>
+            <div className="relative mt-10 overflow-hidden rounded-[3px] bg-ink">
+              <svg viewBox="0 0 640 400" role="img" aria-label="Map showing Glory House on Northernhay Street, Exeter" className="block w-full">
+                <rect width="640" height="400" fill="#1e1c18" />
+                <g stroke="#2b2822" strokeWidth="16" fill="none"><path d="M-20 130 H660" /><path d="M-20 300 H660" /><path d="M140 -20 V420" /><path d="M460 -20 V420" /></g>
+                <g stroke="#26231e" strokeWidth="7" fill="none"><path d="M-20 215 H660" /><path d="M300 -20 V420" /><path d="M-20 55 H660" /><path d="M560 -20 V420" /></g>
+                <path d="M40 40 h150 v70 H40z" fill="#2a3326" opacity=".8" /><path d="M400 310 h180 v80 H400z" fill="#2a3326" opacity=".8" />
+                <circle cx="300" cy="215" r="46" fill="#e8b44a" fillOpacity=".18">
                   <animate attributeName="r" values="34;58;34" dur="3.2s" repeatCount="indefinite" />
-                  <animate attributeName="fill-opacity" values=".32;.04;.32" dur="3.2s" repeatCount="indefinite" /></circle>
-                <circle cx="300" cy="215" r="17" fill="#E8B44A" /><circle cx="300" cy="215" r="7" fill="#05061C" />
-                <text x="328" y="204" fontFamily="Outfit,sans-serif" fontSize="15" fill="#FFE6B0" fontWeight="500">Glory House</text>
-                <text x="328" y="225" fontFamily="Outfit,sans-serif" fontSize="12" fill="#B7BBE6">37 Northernhay Street</text>
-                <text x="48" y="88" fontFamily="Outfit,sans-serif" fontSize="12" fill="#7E86C8">Northernhay Gardens</text>
-                <text x="410" y="358" fontFamily="Outfit,sans-serif" fontSize="12" fill="#7E86C8">Cathedral Green</text>
+                  <animate attributeName="fill-opacity" values=".32;.04;.32" dur="3.2s" repeatCount="indefinite" />
+                </circle>
+                <circle cx="300" cy="215" r="15" fill="#e8b44a" /><circle cx="300" cy="215" r="6" fill="#15130f" />
+                <text x="326" y="206" fontFamily="Hanken Grotesk Variable, sans-serif" fontSize="15" fill="#fff" fontWeight="600">Glory House</text>
+                <text x="326" y="226" fontFamily="Hanken Grotesk Variable, sans-serif" fontSize="12" fill="#b9b3a7">37 Northernhay Street</text>
+                <text x="48" y="88" fontFamily="Hanken Grotesk Variable, sans-serif" fontSize="12" fill="#8a857b">Northernhay Gardens</text>
+                <text x="410" y="358" fontFamily="Hanken Grotesk Variable, sans-serif" fontSize="12" fill="#8a857b">Cathedral Green</text>
               </svg>
-              <div className="mpin">
+              <div className="flex flex-wrap items-center justify-between gap-3 border-t border-white/10 px-5 py-4 text-[13.5px] text-white/65">
                 <span>Exeter Central station — 4 minutes on foot</span>
-                <a href={s.mapsUrl} target="_blank" rel="noopener noreferrer">Open in Maps</a>
+                <Btn href={s.mapsUrl} variant="gold" size="sm">Open in Maps</Btn>
               </div>
             </div>
           </div>
-          <PrayerForm />
+          <div className="md:col-span-6 md:col-start-7" data-anim="">
+            <div className="rounded-[3px] border border-rule bg-chalk p-7 md:p-10"><PrayerForm /></div>
+          </div>
         </div>
       </section>
     </>

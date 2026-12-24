@@ -294,3 +294,25 @@ Paste the private key including its quotes and `\n` escapes.
 - [ ] Testimonies confirmed with the people quoted
 - [ ] `rccgexeter.org` pointed at the new host
 # rccgexeter
+
+---
+
+## Design system (December 2026 restyle)
+
+The site now uses the same design language as the Samprec Consultants site:
+
+- **Palette:** warm ink `#15130f`, limestone `#f6f5f2`, chalk white and hairline rules, with RCCG gold as the
+  accent (`gold` `#8f6514` on light backgrounds, `gold-bright` `#e8b44a` on dark).
+- **Type:** Newsreader (display, with italic accents) and Hanken Grotesk (text), loaded from `@fontsource`.
+- **Styling:** Tailwind CSS v4 — tokens and shared classes live in `src/app/globals.css`.
+- **Motion:** quiet reveal-on-scroll (`data-anim`), headline words rising out of a mask, slow push-in on photographs
+  (Framer Motion in the hero carousel and menus).
+- **Building blocks:** `src/components/kit.jsx` (Label, SectionHead, Btn, ArrowLink, RiseTitle), `HeroCarousel`,
+  `PageHero`, `Header` (utility bar + mega-menu), `Footer`, `CtaBand`.
+
+Headings in `/content` accept `*italic*` for the accent words, e.g. `"Find *your people.*"`.
+The home carousel slides are in `content/pages.json` → `home.slides` (kicker, title, text, button, image, optional video).
+
+The images in `public/media` are still placeholders, re-toned to the warm palette. Replace them with real parish
+photographs (through `/admin` → Media, or by dropping files into `public/media/images`) — the design is built to let
+photography carry the colour.

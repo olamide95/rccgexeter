@@ -1,15 +1,13 @@
-import Link from "next/link";
+import { ArrowLink, Label } from "@/components/kit";
 
 export default function NotFound() {
   return (
-    <section className="phero" style={{ minHeight: "70vh" }}>
-      <div className="aurora"><i className="b1" /><i className="b3" /></div>
-      <div className="wrap" style={{ position: "relative", zIndex: 5 }}>
-        <p className="crumb">Page not found</p>
-        <h1 className="splitme">That Page Has Moved On</h1>
-        <p className="lede" style={{ marginInline: "auto" }}>
-          The link you followed no longer exists — but Sunday is still 10:00am.</p>
-        <Link className="btn btn-gold btn-lg" style={{ marginTop: "2rem" }} href="/">Back Home</Link>
+    <section className="bg-ink py-32 text-white md:py-44">
+      <div className="container-grid">
+        <Label tone="bright">Page not found</Label>
+        <h1 className="t-display mt-6 max-w-[14ch] text-[clamp(44px,7vw,96px)]">That page has <em className="text-gold-bright">moved on.</em></h1>
+        <p className="t-lede mt-8 max-w-[44ch] text-white/65">The link you followed no longer exists — but Sunday is still 10:00am.</p>
+        <div className="mt-10"><ArrowLink href="/">Back to the home page</ArrowLink></div>
       </div>
     </section>
   );

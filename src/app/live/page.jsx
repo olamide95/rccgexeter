@@ -3,6 +3,7 @@ import { getContent } from "@/lib/content";
 import PageHero from "@/components/PageHero";
 import Player from "@/components/Player";
 import NextService from "@/components/NextService";
+import { Label } from "@/components/kit";
 
 export const metadata = { title: "Watch Live — RCCG Glory of God Parish, Exeter" };
 
@@ -11,39 +12,33 @@ export default async function LivePage() {
   const embed = c.media.liveEmbed;
   return (
     <>
-      <PageHero crumb="Watch Live" heading="Join Us From Anywhere" image={c.media.liveThumb}
+      <PageHero crumb="Watch live" heading="Join us *from anywhere.*" image={c.media.liveThumb}
         lede="Sunday 10:00am and Wednesday 6:00pm, London time. Wherever you are, there is a seat." />
-      <section className="sec dark" style={{ paddingTop: "clamp(2rem,4vw,3rem)" }}>
-        <div className="aurora" style={{ opacity: .45 }}><i className="b2" /></div>
-        <div className="wrap">
-          <Player image={c.media.liveThumb} tag="Live Stream" embed={embed} href="/sermons"
-            style={{ maxWidth: 1040, marginInline: "auto" }} />
+      <section className="bg-ink py-20 text-white md:py-28">
+        <div className="container-grid">
+          <Player image={c.media.liveThumb} tag="Live stream" embed={embed} href="/sermons" className="mx-auto max-w-[1100px]" />
           {!embed && (
-            <p style={{ textAlign: "center", marginTop: "1.5rem", color: "var(--dim)", fontSize: "var(--t-sm)" }}>
-              Add your YouTube or Facebook embed URL to <code>liveEmbed</code> in content/media.json
-              (or through /admin) and this player goes live.
+            <p className="mx-auto mt-5 max-w-[1100px] text-[13.5px] text-white/45">
+              Add the YouTube or Facebook embed link to <code>liveEmbed</code> in the admin panel and this player goes live.
             </p>
           )}
-          <div className="svcs" style={{ marginTop: "3.2rem" }}>
-            <div className="glass tilt" data-anim="up">
-              <div style={{ fontSize: ".66rem", letterSpacing: ".2em", textTransform: "uppercase", color: "var(--gold)" }}>Next stream</div>
-              <div style={{ fontFamily: "var(--serif)", fontSize: "var(--t-lg)", color: "#fff", marginTop: ".7rem" }}>
-                <NextService site={c.site} variant="plain" />
-              </div>
-              <p style={{ fontSize: "var(--t-sm)", marginTop: ".6rem", color: "var(--dim)" }}>All times are Europe/London.</p>
+          <dl className="mx-auto mt-16 grid max-w-[1100px] border-t border-white/12 md:grid-cols-3">
+            <div className="border-b border-white/12 py-8 md:border-b-0 md:border-r md:pr-8" data-anim="">
+              <dt><Label tone="bright">Next stream</Label></dt>
+              <dd className="t-title mt-4 text-[24px]"><NextService site={c.site} variant="plain" /></dd>
+              <p className="mt-2 text-[13.5px] text-white/45">All times are Europe/London.</p>
             </div>
-            <div className="glass tilt" data-anim="up" style={{ transitionDelay: ".1s" }}>
-              <div style={{ fontSize: ".66rem", letterSpacing: ".2em", textTransform: "uppercase", color: "var(--gold)" }}>Prayer during service</div>
-              <div style={{ fontFamily: "var(--serif)", fontSize: "var(--t-lg)", color: "#fff", marginTop: ".7rem" }}>{c.site.prayerLine}</div>
-              <p style={{ fontSize: "var(--t-sm)", marginTop: ".6rem", color: "var(--dim)" }}>Call in and someone will pray with you live.</p>
+            <div className="border-b border-white/12 py-8 md:border-b-0 md:border-r md:px-8" data-anim="">
+              <dt><Label tone="bright">Prayer during the service</Label></dt>
+              <dd className="t-title t-figure mt-4 text-[24px]">{c.site.prayerLine}</dd>
+              <p className="mt-2 text-[13.5px] text-white/45">Call in and someone will pray with you live.</p>
             </div>
-            <div className="glass tilt" data-anim="up" style={{ transitionDelay: ".2s" }}>
-              <div style={{ fontSize: ".66rem", letterSpacing: ".2em", textTransform: "uppercase", color: "var(--gold)" }}>Missed it?</div>
-              <div style={{ fontFamily: "var(--serif)", fontSize: "var(--t-lg)", color: "#fff", marginTop: ".7rem" }}>Full archive</div>
-              <p style={{ fontSize: "var(--t-sm)", marginTop: ".6rem" }}>
-                <Link href="/sermons" style={{ color: "var(--gold-hi)" }}>Browse past services</Link></p>
+            <div className="py-8 md:pl-8" data-anim="">
+              <dt><Label tone="bright">Missed it?</Label></dt>
+              <dd className="t-title mt-4 text-[24px]">The full archive</dd>
+              <Link href="/sermons" className="link-rule mt-3 inline-block text-[14px] text-gold-bright">Browse past services</Link>
             </div>
-          </div>
+          </dl>
         </div>
       </section>
     </>

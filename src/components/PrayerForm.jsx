@@ -49,7 +49,7 @@ export default function PrayerForm({ compact = false }) {
   }
 
   return (
-    <form className="form" onSubmit={onSubmit} noValidate data-anim={compact ? undefined : "right"}>
+    <form className="form" onSubmit={onSubmit} noValidate>
       <div className="row2">
         <div className="field">
           <label htmlFor="pf-name">Your name</label>
@@ -77,16 +77,16 @@ export default function PrayerForm({ compact = false }) {
         <textarea id="pf-message" value={form.message} onChange={set("message")} required
           placeholder="Tell us what to pray about. Write as much or as little as you like." />
       </div>
-      <label style={{ display: "flex", gap: ".7rem", alignItems: "flex-start", fontSize: ".9rem", color: "var(--dim)" }}>
+      <label className="flex items-start gap-3 text-[14.5px] text-graphite">
         <input type="checkbox" checked={form.confidential} onChange={set("confidential")}
-          style={{ width: "auto", marginTop: ".35rem" }} />
+          className="mt-1 size-4 accent-[#b07d1c]" />
         <span>Keep this confidential — share it only with the pastors, not the wider prayer band.</span>
       </label>
       {status.text ? <p className="fstatus show">{status.text}</p> : null}
-      <button className="btn btn-gold btn-lg" type="submit" disabled={busy} style={{ justifySelf: "start" }}>
-        {busy ? "Sending…" : "Send To The Prayer Team"}
+      <button className="btn btn-ink btn-lg justify-self-start" type="submit" disabled={busy}>
+        {busy ? "Sending…" : "Send to the prayer team"}
       </button>
-      <p style={{ fontSize: "var(--t-xs)", color: "var(--dim)" }}>
+      <p className="text-[13px] text-graphite-light">
         Your details are never shared outside the parish.
       </p>
     </form>

@@ -108,7 +108,7 @@ export default function AdminDashboard({ email, local }) {
                 </span>
               </div>
               <p className="note" style={{ marginTop: ".4rem" }}>
-                {r.subject} — <a href={`mailto:${r.email}`} style={{ color: "var(--gold-hi)" }}>{r.email}</a>
+                {r.subject} — <a href={`mailto:${r.email}`} style={{ color: "#8f6514" }}>{r.email}</a>
                 {r.phone ? ` — ${r.phone}` : ""}
               </p>
               <p className="pr-m">{r.message}</p>

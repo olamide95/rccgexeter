@@ -1,36 +1,31 @@
 /**
- * Every photo / video slot on the site.
- * Pass src from content/media.json (or any collection). If src is empty
- * an animated placeholder renders instead, so the layout never breaks.
+ * Every photo / video slot on the site. Pass src from content/media.json.
+ * A warm plate sits behind it, so a slow or missing photo still reads as a
+ * considered surface rather than a white box.
  */
 export default function Media({
-  src = "", caption = "", className = "", style = {},
-  kenBurns = false, zoomable = false, seed = 0, anim, video = false, as: Tag = "figure"
+  src = "", caption = "", alt = "", className = "", style = {}, imgClassName = "",
+  kenBurns = false, video = false, priority = false, as: Tag = "figure"
 }) {
   const isVideo = video || /\.(mp4|webm|mov)(\?|$)/i.test(src);
-  const cls = ["media", kenBurns ? "kb" : "", zoomable ? "zoomable" : "", className].filter(Boolean).join(" ");
-
+  const positioned = /(^|\s)(absolute|fixed|sticky)(\s|$)/.test(className);
   return (
-    <Tag className={cls} style={{ margin: 0, ...style }} data-anim={anim}>
-      {!src && (
-        <span className="ph">
-          <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <g stroke="#FFE6B0" strokeOpacity=".26" strokeWidth="1.2" fill="none">
-              <path d={`M200 ${130 + (seed % 40)} V500 M120 500 V215 a80 80 0 0 1 160 0 V500`} />
-              <path d="M50 500 V270 a150 150 0 0 1 300 0 V500" />
-            </g>
-            <circle cx="200" cy={150 + (seed % 30)} r="48" fill="none" stroke="#FFE6B0" strokeOpacity=".55" strokeWidth="1.3" />
-            <circle cx="200" cy={150 + (seed % 30)} r="22" fill="#FFE6B0" fillOpacity=".4" />
-          </svg>
-        </span>
+    <Tag className={`plate overflow-hidden ${positioned ? "" : "relative"} ${kenBurns ? "kb" : ""} ${className}`} style={{ margin: 0, ...style }}>
+      {src && !isVideo && (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={src} alt={alt || caption} loading={priority ? "eager" : "lazy"}
+          className={`absolute inset-0 size-full object-cover ${imgClassName}`} />
       )}
-      {src && !isVideo && <img className="ready" src={src} alt={caption} loading="lazy" />}
       {src && isVideo && (
-        <video className="ready" playsInline muted loop autoPlay preload="metadata">
+        <video className={`absolute inset-0 size-full object-cover ${imgClassName}`} playsInline muted loop autoPlay preload="metadata" aria-hidden>
           <source src={src} />
         </video>
       )}
-      {caption ? <figcaption className="cap">{caption}</figcaption> : null}
+      {caption ? (
+        <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink/80 to-transparent px-5 pb-4 pt-10 text-[13px] text-white/85">
+          {caption}
+        </figcaption>
+      ) : null}
     </Tag>
   );
 }
