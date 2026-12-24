@@ -9,22 +9,24 @@
  * ========================================================================== */
 
 @theme {
-  --color-ink: #15130f;
-  --color-pine: #1e1c18;
-  --color-moss: #2b2822;
-  --color-limestone: #f6f5f2;
-  --color-limestone-dim: #ecebe6;
+  --color-ink: #121735;
+  --color-pine: #1a2049;
+  --color-moss: #262d62;
+  --color-limestone: #f6f5f1;
+  --color-limestone-dim: #ecebe4;
   --color-chalk: #ffffff;
-  --color-rule: #e2dfd8;
+  --color-rule: #e3e1db;
   --color-rule-dark: rgb(255 255 255 / 0.13);
-  --color-graphite: #57534b;
-  --color-graphite-light: #8a857b;
+  --color-graphite: #50526a;
+  --color-graphite-light: #898ba0;
 
-  /* RCCG gold: deep for text on light, bright on dark */
-  --color-gold: #8f6514;
+  /* From the parish logo: royal indigo for accents on light, gold for accents on dark */
+  --color-gold: #3f3f95;
+  --color-royal: #3f3f95;
+  --color-royal-deep: #273272;
   --color-gold-bright: #e8b44a;
-  --color-gold-pale: #f6ecd6;
-  --color-gold-deep: #b07d1c;
+  --color-gold-pale: #ecebf7;
+  --color-gold-deep: #c99a2e;
 
   --color-ok: #2f6b4f;
   --color-risk: #a3372b;
@@ -38,8 +40,8 @@
 @layer base {
   /* legacy variables still read by the admin panel */
   :root {
-    --gold: #8f6514;
-    --g-gold: #b07d1c;
+    --gold: #3f3f95;
+    --g-gold: #e8b44a;
     --t-xl: 42px;
   }
   html {
@@ -157,7 +159,7 @@
     background-color: var(--color-pine);
     background-image:
       radial-gradient(120% 90% at 18% 8%, rgb(255 255 255 / 0.08), transparent 60%),
-      linear-gradient(145deg, #26231e 0%, #15130f 55%, #2a251e 100%);
+      linear-gradient(145deg, #262d62 0%, #121735 55%, #2c3279 100%);
   }
 
   /* --- link with a rule that extends ----------------------------------- */
@@ -236,14 +238,21 @@
     background-color: var(--color-moss);
   }
   .btn-gold {
-    background-color: var(--color-gold-deep);
-    color: #fff;
+    background-color: var(--color-gold-bright);
+    color: var(--color-ink);
   }
   .btn-gold:hover {
-    background-color: var(--color-gold);
+    background-color: #f2c766;
   }
   .btn-gold::after {
-    background-color: #fff;
+    background-color: var(--color-ink);
+  }
+  .btn-royal {
+    background-color: var(--color-royal);
+    color: #fff;
+  }
+  .btn-royal:hover {
+    background-color: var(--color-royal-deep);
   }
   .btn-outline {
     border-color: rgb(21 19 15 / 0.25);
@@ -299,8 +308,8 @@
   .field textarea:focus,
   .field select:focus {
     outline: none;
-    border-color: var(--color-gold-deep);
-    box-shadow: 0 0 0 3px rgb(232 180 74 / 0.2);
+    border-color: var(--color-royal);
+    box-shadow: 0 0 0 3px rgb(63 63 149 / 0.18);
   }
   .field textarea {
     min-height: 150px;
@@ -319,7 +328,7 @@
   .fstatus {
     display: none;
     border-radius: 3px;
-    border-left: 3px solid var(--color-gold-deep);
+    border-left: 3px solid var(--color-royal);
     background: var(--color-gold-pale);
     padding: 14px 16px;
     font-size: 14.5px;

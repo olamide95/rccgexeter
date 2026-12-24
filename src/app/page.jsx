@@ -18,6 +18,7 @@ export default async function HomePage() {
     kicker: home.kicker, title: home.heading, text: home.lede, ctaLabel: "Plan your visit", ctaHref: "/contact",
     image: c.media.heroPoster, video: c.media.heroVideo,
   }];
+  const pastors = c.pages.leadership?.parishPastors || {};
   const [lead, ...rest] = (home.welcomeHeading || "").split(home.welcomeHighlight || "\u0000");
 
   return (
@@ -65,14 +66,14 @@ export default async function HomePage() {
       <section className="bg-limestone pb-24 md:pb-32">
         <div className="container-grid grid gap-5 md:grid-cols-12">
           <div className="md:col-span-7" data-anim="">
-            <Media src={c.media.welcome} caption="Sunday worship at Glory House" className="aspect-[4/3] rounded-[2px]" />
+            <Media src={c.media.welcome} caption="Worship at Glory of God Parish, Exeter" className="aspect-[4/3] rounded-[2px]" />
           </div>
           <div className="flex flex-col gap-5 md:col-span-5">
             <div data-anim=""><Media src={c.media.welcome2} className="aspect-[4/3] rounded-[2px]" /></div>
             <div className="rounded-[2px] bg-ink p-8 text-white" data-anim="">
-              <Label tone="bright">Our commission</Label>
+              <Label tone="bright">Our vision</Label>
               <p className="t-title mt-4 text-[clamp(20px,1.8vw,26px)] leading-snug">
-                To meet the physical needs of Exeter and its environs — regardless of anyone&apos;s past or present.
+                To make heaven, to take as many people with us, and to have a member of RCCG in every family of all nations.
               </p>
             </div>
           </div>
@@ -93,7 +94,7 @@ export default async function HomePage() {
       {/* start here */}
       <section className="bg-chalk py-24 md:py-32">
         <div className="container-grid">
-          <SectionHead eyebrow="Start here" title="However you arrived, *there is a next step.*"
+          <SectionHead eyebrow="Start here" title="Your seat is reserved — *here is your next step.*"
             action={<Btn href="/contact" variant="outline">Plan your visit</Btn>} />
           <div className="mt-16 grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-4">
             {(c.pages.startHere || []).map((it, i) => <FeatureCard key={i} item={it} index={i} />)}
@@ -118,8 +119,8 @@ export default async function HomePage() {
       {/* ministries */}
       <section className="bg-limestone py-24 md:py-32">
         <div className="container-grid">
-          <SectionHead eyebrow="Our ministries" title="A place for *everyone* in your house."
-            intro="Children, teens, students, women, men and families — every ministry is open."
+          <SectionHead eyebrow="Our ministries" title="A ministry for *every member* of your family."
+            intro="Married or single, men and women of any age, students and children — there is a ministry designed for you."
             action={<Btn href="/ministries" variant="ink">All ministries</Btn>} />
           <div className="mt-16 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {c.ministries.slice(0, 4).map((m, i) => <MinistryCard key={m.slug} item={m} index={i} />)}
@@ -134,8 +135,8 @@ export default async function HomePage() {
           <div className="md:col-span-5" data-anim="">
             <Label>Sermons &amp; media</Label>
             <h2 className="t-display mt-5 text-[clamp(34px,4.4vw,60px)] text-ink">Missed Sunday? <em className="text-gold">Catch up in full.</em></h2>
-            <p className="t-lede mt-6 text-graphite">Every service is streamed live from 10:00am and kept in the archive afterwards — so you can
-              watch again, or send it to someone who needs it today.</p>
+            <p className="t-lede mt-6 text-graphite">Join our Sunday and Wednesday services live on Zoom (meeting ID {c.site.zoomId}), Facebook and
+              YouTube — and catch up on past messages on our YouTube channel.</p>
             <div className="mt-9 flex flex-wrap gap-3">
               <Btn href="/live" variant="ink">Watch live</Btn>
               <Btn href="/sermons" variant="outline">Browse the archive</Btn>
@@ -144,12 +145,29 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* testimonies */}
-      <section className="bg-ink py-24 md:py-32">
-        <div className="container-grid">
-          <Label tone="bright">Testimonies — what God has done</Label>
-          <div className="mt-10"><Testimonies items={c.testimonies} /></div>
+      {/* pastors */}
+      <section className="bg-ink py-24 text-white md:py-32">
+        <div className="container-grid grid items-center gap-12 md:grid-cols-12">
+          <div className="md:col-span-5" data-anim="">
+            <Media src={c.media.pastorOdewunmi} className="aspect-[4/5] rounded-[2px]" />
+          </div>
+          <div className="md:col-span-6 md:col-start-7" data-anim="">
+            <Label tone="bright">Pastors in charge</Label>
+            <h2 className="t-display mt-5 text-[clamp(36px,4.4vw,60px)]">{pastors.name}</h2>
+            <p className="t-title mt-8 text-[clamp(22px,2.2vw,30px)] italic leading-snug text-gold-bright">&ldquo;{pastors.quote}&rdquo;</p>
+            <p className="mt-7 max-w-[56ch] text-[17px] leading-relaxed text-white/65">{(pastors.body || [])[0]}</p>
+            <div className="mt-10 flex flex-wrap gap-3">
+              <Btn href="/leadership" variant="gold">Meet our pastors</Btn>
+              <Btn href="/contact" variant="ghost">Book a conversation</Btn>
+            </div>
+          </div>
         </div>
+        {c.testimonies?.length ? (
+          <div className="container-grid mt-24">
+            <Label tone="bright">Testimonies — what God has done</Label>
+            <div className="mt-10"><Testimonies items={c.testimonies} /></div>
+          </div>
+        ) : null}
       </section>
 
       {/* events */}

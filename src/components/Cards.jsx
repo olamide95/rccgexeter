@@ -50,7 +50,7 @@ export function EventCard({ item, index = 0, dark = false }) {
     <Link href="/events" data-anim="" style={{ transitionDelay: `${(index % 4) * 0.05}s` }}
       className={`group grid grid-cols-[72px_1fr] items-center gap-x-6 gap-y-3 border-b py-7 md:grid-cols-[96px_160px_1fr_auto] md:gap-x-10 ${dark ? "border-white/12" : "border-rule"}`}>
       <span className="text-center">
-        <span className={`t-num block text-[clamp(44px,4.4vw,60px)] ${dark ? "text-white" : "text-ink"}`}>{item.day}</span>
+        <span className={`t-num block ${/^\d+$/.test(item.day) ? "text-[clamp(44px,4.4vw,60px)]" : "text-[clamp(28px,2.6vw,38px)]"} ${dark ? "text-white" : "text-ink"}`}>{item.day}</span>
         <span className={`t-label mt-2 block ${dark ? "text-gold-bright" : "text-gold"}`}>{item.month}</span>
       </span>
       <div className="hidden overflow-hidden rounded-[2px] md:block">
@@ -67,8 +67,11 @@ export function EventCard({ item, index = 0, dark = false }) {
 
 /** Sermon archive row. */
 export function SermonRow({ item, index = 0 }) {
+  const ext = Boolean(item.videoUrl);
+  const L = ext ? "a" : Link;
+  const props = ext ? { href: item.videoUrl, target: "_blank", rel: "noopener noreferrer" } : { href: "/live" };
   return (
-    <Link href="/live" data-anim="" style={{ transitionDelay: `${(index % 5) * 0.04}s` }}
+    <L {...props} data-anim="" style={{ transitionDelay: `${(index % 5) * 0.04}s` }}
       className="group grid grid-cols-[120px_1fr_auto] items-center gap-6 border-b border-rule py-5 md:grid-cols-[180px_120px_1fr_auto] md:gap-10">
       <div className="relative overflow-hidden rounded-[2px]">
         <Media src={item.image} className="aspect-video" imgClassName="transition-transform duration-700 group-hover:scale-105" />
@@ -81,6 +84,6 @@ export function SermonRow({ item, index = 0 }) {
       <span className="flex size-12 items-center justify-center rounded-full border border-ink/20 text-ink transition-all duration-500 group-hover:border-ink group-hover:bg-ink group-hover:text-white">
         <Play className="size-4 translate-x-[1px]" />
       </span>
-    </Link>
+    </L>
   );
 }

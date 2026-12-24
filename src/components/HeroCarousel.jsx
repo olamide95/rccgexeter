@@ -65,7 +65,7 @@ export default function HeroCarousel({ slides = [] }) {
           </motion.div>
         );
       })}
-      <div aria-hidden className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(21,19,15,0.88)_0%,rgba(21,19,15,0.55)_45%,rgba(21,19,15,0.12)_100%)]" />
+      <div aria-hidden className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(18,23,53,0.88)_0%,rgba(18,23,53,0.55)_45%,rgba(18,23,53,0.12)_100%)]" />
       <div aria-hidden className="absolute inset-x-0 top-0 -z-10 h-56 bg-gradient-to-b from-ink/80 to-transparent" />
       <div aria-hidden className="absolute inset-x-0 bottom-0 -z-10 h-72 bg-gradient-to-t from-ink/90 to-transparent" />
 

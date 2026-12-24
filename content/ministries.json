@@ -1,86 +1,72 @@
 [
   {
-    "slug": "childrens-church",
-    "title": "Children's Church",
-    "body": "Age-appropriate teaching and play every Sunday, led by DBS-checked volunteers.",
-    "icon": "home",
-    "image": "/media/images/ministry-0.jpg"
-  },
-  {
-    "slug": "youth-and-teens",
-    "title": "Youth & Teens",
-    "body": "A safe, honest space for 11–18s to ask hard questions and build real friendships.",
+    "slug": "mens-ministry",
+    "title": "Men of Glory Fellowship",
+    "body": "Supporting the vision of the church and the servant of God — bringing men to a saving relationship with Jesus and equipping them to be world changers for Christ.",
     "icon": "people",
-    "image": "/media/images/ministry-1.jpg"
+    "image": "/media/images/min-men.jpg"
   },
   {
-    "slug": "womens-fellowship",
-    "title": "Women's Fellowship",
-    "body": "Prayer, study and practical support for women in every season of life.",
+    "slug": "womens-ministry",
+    "title": "RCCG Glorious Women Exeter",
+    "body": "Women coming together to foster unity, bring together their gifts and talents, and discover God's purpose for their lives.",
     "icon": "heart",
-    "image": "/media/images/ministry-2.jpg"
+    "image": "/media/images/min-women.jpg"
   },
   {
-    "slug": "mens-fellowship",
-    "title": "Men's Fellowship",
-    "body": "Brothers holding one another accountable in faith, work and family.",
-    "icon": "book",
-    "image": "/media/images/ministry-3.jpg"
+    "slug": "youth-ministry",
+    "title": "Youth Ministry",
+    "body": "Where the youth do the ministry — equipping teenagers and young adults to declare and demonstrate the Kingdom of God.",
+    "icon": "people",
+    "image": "/media/images/min-youth.jpg"
   },
   {
-    "slug": "choir-and-worship",
-    "title": "Choir & Worship",
-    "body": "Singers and musicians leading the parish into the presence of God each week.",
-    "icon": "music",
-    "image": "/media/images/ministry-4.jpg"
-  },
-  {
-    "slug": "prayer-band",
-    "title": "Prayer Band",
-    "body": "The team behind our 24/7 prayer line, standing in the gap day and night.",
-    "icon": "cross",
-    "image": "/media/images/ministry-5.jpg"
-  },
-  {
-    "slug": "students-at-exeter",
-    "title": "Students At Exeter",
-    "body": "A home away from home for university students — meals, lifts and midweek meet-ups.",
-    "icon": "bag",
-    "image": "/media/images/ministry-6.jpg"
-  },
-  {
-    "slug": "community-outreach",
-    "title": "Community Outreach",
-    "body": "Meeting practical needs across Exeter — food, welcome and a hand when it is needed.",
-    "icon": "globe",
-    "image": "/media/images/ministry-7.jpg"
-  },
-  {
-    "slug": "ushering-and-welcome",
-    "title": "Ushering & Welcome",
-    "body": "The first faces you meet — making sure nobody walks in or out unnoticed.",
+    "slug": "childrens-ministry",
+    "title": "Children's Ministry",
+    "body": "\"Train up a child in the way he should go.\" Bible-based, fun teaching that introduces children to Jesus, alongside Sunday service.",
     "icon": "home",
-    "image": "/media/images/ministry-8.jpg"
+    "image": "/media/images/min-children.jpg"
   },
   {
-    "slug": "media-and-sound",
-    "title": "Media & Sound",
-    "body": "Cameras, sound desk and the live stream that carries every service beyond the building.",
-    "icon": "camera",
-    "image": "/media/images/ministry-9.jpg"
+    "slug": "sunday-school",
+    "title": "Sunday School",
+    "body": "In-depth study of the Bible, with questions and answers, every Sunday from 10:00 to 10:45am.",
+    "icon": "book",
+    "image": "/media/images/min-sunday-school.jpg"
+  },
+  {
+    "slug": "house-fellowship",
+    "title": "House Fellowship",
+    "body": "Small groups meeting in members' homes across Exeter to share the Word, discipleship and practical Christianity.",
+    "icon": "home",
+    "image": "/media/images/min-house-fellowship.jpg"
   },
   {
     "slug": "evangelism",
-    "title": "Evangelism",
-    "body": "Taking the gospel into Exeter's streets, campuses and homes, week after week.",
-    "icon": "flag",
-    "image": "/media/images/ministry-10.jpg"
+    "title": "Evangelism & Outreach",
+    "body": "Reaching out in love to our community — preaching the good news and meeting the needs of the less privileged.",
+    "icon": "heart",
+    "image": "/media/images/g-09.jpg"
   },
   {
-    "slug": "couples-and-family",
-    "title": "Couples & Family",
-    "body": "Building marriages and households that reflect Christ, with honest teaching and support.",
-    "icon": "couple",
-    "image": "/media/images/ministry-11.jpg"
+    "slug": "prayer-team",
+    "title": "Prayer Team",
+    "body": "Prayer champions and intercessors who meet weekly to bring the praise and petitions of the church before God.",
+    "icon": "cross",
+    "image": "/media/images/min-prayer.jpg"
+  },
+  {
+    "slug": "choir",
+    "title": "Choir Ministry",
+    "body": "The Glorious Voices of Exeter — praising God with uplifting, Spirit-filled songs that edify His people.",
+    "icon": "music",
+    "image": "/media/images/min-choir.jpg"
+  },
+  {
+    "slug": "drama",
+    "title": "Drama Ministry",
+    "body": "Using creative gifts to share the gospel through inspiring performances that reflect the church's vision.",
+    "icon": "star",
+    "image": "/media/images/min-drama.jpg"
   }
 ]

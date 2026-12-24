@@ -299,20 +299,21 @@ Paste the private key including its quotes and `\n` escapes.
 
 ## Design system (December 2026 restyle)
 
-The site now uses the same design language as the Samprec Consultants site:
+Same layout language as the Samprec Consultants site, in the parish's own colours taken from the logo:
 
-- **Palette:** warm ink `#15130f`, limestone `#f6f5f2`, chalk white and hairline rules, with RCCG gold as the
-  accent (`gold` `#8f6514` on light backgrounds, `gold-bright` `#e8b44a` on dark).
+- **Palette:** deep navy `#121735` (ink), royal indigo `#3f3f95` (accents on light backgrounds), logo navy `#273272`,
+  gold `#e8b44a` (accents and the main buttons on dark), warm ivory `#f6f5f1` and hairline rules.
 - **Type:** Newsreader (display, with italic accents) and Hanken Grotesk (text), loaded from `@fontsource`.
 - **Styling:** Tailwind CSS v4 — tokens and shared classes live in `src/app/globals.css`.
-- **Motion:** quiet reveal-on-scroll (`data-anim`), headline words rising out of a mask, slow push-in on photographs
-  (Framer Motion in the hero carousel and menus).
+- **Motion:** reveal-on-scroll (`data-anim`), headline words rising out of a mask, slow push-in on photographs.
 - **Building blocks:** `src/components/kit.jsx` (Label, SectionHead, Btn, ArrowLink, RiseTitle), `HeroCarousel`,
-  `PageHero`, `Header` (utility bar + mega-menu), `Footer`, `CtaBand`.
+  `PageHero`, `Header` (utility bar + mega-menu), `Footer`, `CtaBand`, `Markdown`.
 
 Headings in `/content` accept `*italic*` for the accent words, e.g. `"Find *your people.*"`.
-The home carousel slides are in `content/pages.json` → `home.slides` (kicker, title, text, button, image, optional video).
+The home carousel slides are in `content/pages.json` → `home.slides`.
 
-The images in `public/media` are still placeholders, re-toned to the warm palette. Replace them with real parish
-photographs (through `/admin` → Media, or by dropping files into `public/media/images`) — the design is built to let
-photography carry the colour.
+### Content
+Text, photos, ministries, beliefs, values, the RCCG origin story, bank details, phone numbers, Zoom ID, social links,
+YouTube messages and blog articles were taken from the parish's existing site, rccgexeter.org (December 2026).
+Articles open at `/writing/<slug>`. Testimonies and the parish-team list are empty until real ones are added in `/admin`;
+those sections stay hidden while empty.

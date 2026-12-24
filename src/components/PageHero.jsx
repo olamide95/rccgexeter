@@ -6,7 +6,7 @@ export default function PageHero({ crumb, heading, lede, image, aside }) {
   return (
     <section className="relative isolate overflow-hidden bg-ink">
       <Media src={image} kenBurns priority className="absolute inset-0 -z-10 size-full" />
-      <div aria-hidden className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(21,19,15,0.9)_0%,rgba(21,19,15,0.66)_55%,rgba(21,19,15,0.45)_100%)]" />
+      <div aria-hidden className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(18,23,53,0.9)_0%,rgba(18,23,53,0.66)_55%,rgba(18,23,53,0.45)_100%)]" />
       <div className="container-grid relative grid gap-x-12 gap-y-10 py-20 md:grid-cols-12 md:py-28">
         <div className="md:col-span-7">
           <Label tone="bright">{crumb}</Label>

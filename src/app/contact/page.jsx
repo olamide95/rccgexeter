@@ -9,10 +9,10 @@ export default async function ContactPage() {
   const c = await getContent();
   const s = c.site;
   const blocks = [
-    ["Visit us", <>{s.venue}<br />{s.address1}<br />{s.address2}</>],
-    ["Call us", <><a className="hover:text-gold" href={`tel:${s.prayerLineTel}`}>{s.prayerLine}</a> — 24/7 prayer line<br /><a className="hover:text-gold" href={`tel:${s.officeTel}`}>{s.office}</a> — parish office</>],
-    ["Service times", <>Sunday 10:00am<br />Wednesday 6:00pm<br />Doors open 30 minutes before</>],
-    ["Write to us", <a className="hover:text-gold" href={`mailto:${s.email}`}>{s.email}</a>],
+    ["Visit us", <>{s.venue}<br />{s.address1}<br />{s.address2}<br /><a className="text-gold hover:underline" href={`tel:${s.landlineTel}`}>{s.landline}</a></>],
+    ["Call us", <><a className="hover:text-gold" href={`tel:${s.prayerLineTel}`}>{s.prayerLine}</a><br /><span className="text-graphite">24/7 prayer line</span><br /><a className="hover:text-gold" href={`tel:${s.officeTel}`}>{s.office}</a><br /><span className="text-graphite">Parish office &amp; WhatsApp</span></>],
+    ["Service times", <>Sunday 10:00am<br />Wednesday 6:00pm<br />Last Friday vigil 10:00pm<br /><span className="text-graphite">Zoom ID {s.zoomId}</span></>],
+    ["Write to us", <><a className="hover:text-gold" href={`mailto:${s.email}`}>{s.email}</a><br /><span className="text-graphite">Correspondence:</span><br />{s.correspondence}</>],
   ];
   return (
     <>
@@ -39,22 +39,22 @@ export default async function ContactPage() {
             <p className="t-lede mt-6 text-graphite">Everything you write stays between you, the pastors and the prayer band.</p>
             <div className="relative mt-10 overflow-hidden rounded-[3px] bg-ink">
               <svg viewBox="0 0 640 400" role="img" aria-label="Map showing Glory House on Northernhay Street, Exeter" className="block w-full">
-                <rect width="640" height="400" fill="#1e1c18" />
-                <g stroke="#2b2822" strokeWidth="16" fill="none"><path d="M-20 130 H660" /><path d="M-20 300 H660" /><path d="M140 -20 V420" /><path d="M460 -20 V420" /></g>
-                <g stroke="#26231e" strokeWidth="7" fill="none"><path d="M-20 215 H660" /><path d="M300 -20 V420" /><path d="M-20 55 H660" /><path d="M560 -20 V420" /></g>
-                <path d="M40 40 h150 v70 H40z" fill="#2a3326" opacity=".8" /><path d="M400 310 h180 v80 H400z" fill="#2a3326" opacity=".8" />
+                <rect width="640" height="400" fill="#1a2049" />
+                <g stroke="#262d62" strokeWidth="16" fill="none"><path d="M-20 130 H660" /><path d="M-20 300 H660" /><path d="M140 -20 V420" /><path d="M460 -20 V420" /></g>
+                <g stroke="#20275a" strokeWidth="7" fill="none"><path d="M-20 215 H660" /><path d="M300 -20 V420" /><path d="M-20 55 H660" /><path d="M560 -20 V420" /></g>
+                <path d="M40 40 h150 v70 H40z" fill="#24406a" opacity=".8" /><path d="M400 310 h180 v80 H400z" fill="#24406a" opacity=".8" />
                 <circle cx="300" cy="215" r="46" fill="#e8b44a" fillOpacity=".18">
                   <animate attributeName="r" values="34;58;34" dur="3.2s" repeatCount="indefinite" />
                   <animate attributeName="fill-opacity" values=".32;.04;.32" dur="3.2s" repeatCount="indefinite" />
                 </circle>
-                <circle cx="300" cy="215" r="15" fill="#e8b44a" /><circle cx="300" cy="215" r="6" fill="#15130f" />
+                <circle cx="300" cy="215" r="15" fill="#e8b44a" /><circle cx="300" cy="215" r="6" fill="#121735" />
                 <text x="326" y="206" fontFamily="Hanken Grotesk Variable, sans-serif" fontSize="15" fill="#fff" fontWeight="600">Glory House</text>
                 <text x="326" y="226" fontFamily="Hanken Grotesk Variable, sans-serif" fontSize="12" fill="#b9b3a7">37 Northernhay Street</text>
                 <text x="48" y="88" fontFamily="Hanken Grotesk Variable, sans-serif" fontSize="12" fill="#8a857b">Northernhay Gardens</text>
                 <text x="410" y="358" fontFamily="Hanken Grotesk Variable, sans-serif" fontSize="12" fill="#8a857b">Cathedral Green</text>
               </svg>
               <div className="flex flex-wrap items-center justify-between gap-3 border-t border-white/10 px-5 py-4 text-[13.5px] text-white/65">
-                <span>Exeter Central station — 4 minutes on foot</span>
+                <span>Need a lift? Free church bus pickup around Exeter — call <a className="text-white" href={`tel:${s.busPickupTel}`}>{s.busPickup}</a></span>
                 <Btn href={s.mapsUrl} variant="gold" size="sm">Open in Maps</Btn>
               </div>
             </div>

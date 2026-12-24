@@ -20,13 +20,23 @@ export default async function LeadershipPage() {
             <Media src={c.media.pastorOdewunmi} className="aspect-[4/5] rounded-[2px]" />
           </div>
           <div className="md:col-span-6 md:col-start-7" data-anim="">
-            <Label>Parish pastors</Label>
+            <Label>{pp.role || "Parish pastors"}</Label>
             <h2 className="t-display mt-4 text-[clamp(38px,4.6vw,64px)] text-ink">{pp.name}</h2>
             {pp.quote ? <p className="t-title mt-8 text-[clamp(22px,2vw,28px)] italic leading-snug text-gold">&ldquo;{pp.quote}&rdquo;</p> : null}
             <div className="mt-8 space-y-5 text-[17px] leading-relaxed text-graphite">
               {(pp.body || []).map((p, i) => <p key={i}>{p}</p>)}
             </div>
-            <Btn href="/contact" variant="ink" className="mt-10">Book a conversation</Btn>
+            {pp.prayer ? (
+              <div className="mt-10 rounded-[3px] border-l-[3px] border-gold bg-gold-pale p-6">
+                <p className="t-label text-gold">If you are not yet born again, pray this prayer</p>
+                <p className="t-title mt-3 text-[20px] italic leading-snug text-ink">&ldquo;{pp.prayer}&rdquo;</p>
+                <p className="mt-3 text-[14.5px] text-graphite">If you prayed this from your heart, write to us and we will be in touch to teach you more about the ways of God.</p>
+              </div>
+            ) : null}
+            <div className="mt-8 flex flex-wrap gap-3">
+              <Btn href="/contact" variant="royal">Send us a message</Btn>
+              <Btn href={c.site.whatsapp} variant="outline">Chat on WhatsApp</Btn>
+            </div>
           </div>
         </div>
       </section>
@@ -37,7 +47,7 @@ export default async function LeadershipPage() {
             <Media src={c.media.pastorAdeboye} className="aspect-[4/5] rounded-[2px]" />
           </div>
           <div className="md:col-span-6" data-anim="">
-            <Label>General Overseer, RCCG worldwide</Label>
+            <Label>{go.role || "General Overseer, RCCG worldwide"}</Label>
             <h2 className="t-display mt-4 text-[clamp(38px,4.6vw,64px)] text-ink">{go.name}</h2>
             {go.lede ? <p className="t-lede mt-8 text-ink/80">{go.lede}</p> : null}
             <div className="mt-6 space-y-5 text-[17px] leading-relaxed text-graphite">
@@ -47,6 +57,7 @@ export default async function LeadershipPage() {
         </div>
       </section>
 
+      {c.team?.length ? (
       <section className="bg-chalk py-24 md:py-32">
         <div className="container-grid">
           <SectionHead eyebrow="Parish team" title="Serving *alongside.*" />
@@ -62,6 +73,7 @@ export default async function LeadershipPage() {
           </div>
         </div>
       </section>
+      ) : null}
     </>
   );
 }

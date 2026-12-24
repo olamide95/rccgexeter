@@ -12,9 +12,9 @@
   "officeTel": "+447593588663",
   "email": "info@rccgexeter.org",
   "socials": {
-    "facebook": "#",
-    "youtube": "#",
-    "instagram": "#"
+    "facebook": "https://www.facebook.com/glory.exeterrccg/",
+    "youtube": "https://www.youtube.com/@rccggloryofgodexeter1106",
+    "instagram": "https://www.instagram.com/rccgexeteruk/"
   },
   "services": [
     {
@@ -27,8 +27,8 @@
       "name": "Sunday Worship",
       "time": "10:00",
       "meridiem": "AM",
-      "description": "Our main celebration — worship, the word, communion on first Sundays, and children's church alongside.",
-      "image": "/media/images/gallery-0.jpg"
+      "description": "Praise, worship and the preached word, with Sunday School from 10:00 to 10:45am and children's and youth church alongside. Thanksgiving service every first Sunday.",
+      "image": "/media/images/hero-2.jpg"
     },
     {
       "day": 3,
@@ -40,8 +40,8 @@
       "name": "Midweek Service",
       "time": "6:00",
       "meridiem": "PM",
-      "description": "Bible study, prayer and testimony — a quieter, conversational evening in the middle of the week.",
-      "image": "/media/images/gallery-2.jpg"
+      "description": "Bible study and prayer every Wednesday — at Glory House and online on Zoom, Facebook and YouTube.",
+      "image": "/media/images/hero-3.jpg"
     }
   ],
   "prayerCard": {
@@ -49,43 +49,52 @@
     "time": "24",
     "meridiem": "/7",
     "name": "Prayer Line",
-    "description": "Someone is always ready to pray with you. Call any hour of any day.",
-    "image": "/media/images/gallery-4.jpg"
+    "description": "Need prayer or have a pressing matter? Our 24/7 prayer support team is ready to pray with you.",
+    "image": "/media/images/hero-4.jpg"
   },
   "giving": {
-    "accountName": "RCCG Glory of God Parish",
-    "sortCode": "00-00-00",
-    "accountNumber": "00000000",
-    "giftAid": "+25% at no cost",
-    "note": "Bank details above are placeholders until the parish confirms them."
+    "bank": "HSBC",
+    "sortCode": "40-20-30",
+    "accountNumber": "72368048",
+    "iban": "GB12 HBUK 4020 3072 3680 48",
+    "note": "Please use your name as the payment reference. UK taxpayers can ask the parish office about Gift Aid."
   },
   "stats": [
     {
       "value": 18,
-      "suffix": "+",
-      "label": "Years in Exeter"
+      "suffix": "",
+      "label": "Years of worship in Exeter, since 2008"
     },
     {
-      "value": 12,
+      "value": 10,
       "suffix": "",
-      "label": "Ministries"
+      "label": "Ministries for every age and stage"
     },
     {
       "value": 24,
       "suffix": "/7",
-      "label": "Prayer Line"
+      "label": "Prayer line, answered day and night"
     },
     {
-      "value": 190,
-      "suffix": "+",
-      "label": "Nations"
+      "value": 1952,
+      "suffix": "",
+      "label": "The year the Redeemed Christian Church of God began"
     }
   ],
   "marquee": [
     "He shall bless my bread and my water",
-    "I shall not die but live",
+    "He will take away sickness from me",
     "The number of my days I will fulfil",
-    "Glory of God Parish, Exeter",
-    "You have found the right family"
-  ]
+    "I shall not die but live",
+    "To declare the works of God"
+  ],
+  "landline": "01392 217868",
+  "landlineTel": "+441392217868",
+  "correspondence": "2 Tristan Close, Exeter, EX4 9BS",
+  "zoomId": "759 294 3088",
+  "zoomUrl": "https://zoom.us/j/7592943088",
+  "busPickup": "+44 (0) 7920 680039",
+  "busPickupTel": "+447920680039",
+  "whatsapp": "https://api.whatsapp.com/send?phone=447593588663&text=Hello",
+  "founded": 2008
 }

@@ -13,7 +13,7 @@ export default function Player({ image, tag = "Live Sunday", embed = "", href = 
     );
   }
   return (
-    <Link href={href} className={`group relative block aspect-video overflow-hidden rounded-[2px] bg-ink ${className}`} data-anim="" aria-label="Watch the service">
+    <Link href={href} target={href.startsWith("http") ? "_blank" : undefined} className={`group relative block aspect-video overflow-hidden rounded-[2px] bg-ink ${className}`} data-anim="" aria-label="Watch the service">
       <Media src={image} className="size-full" imgClassName="opacity-80 transition-transform duration-[1200ms] group-hover:scale-105" />
       <span className="absolute inset-0 bg-gradient-to-t from-ink/70 to-transparent" />
       <span className="absolute left-5 top-5 flex items-center gap-2 rounded-full bg-ink/70 px-3.5 py-1.5 text-[11px] font-[700] uppercase tracking-[.14em] text-white backdrop-blur">

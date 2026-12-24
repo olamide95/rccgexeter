@@ -55,7 +55,7 @@ export default function Footer({ site }) {
             <address className="mt-5 not-italic text-[14.5px] leading-[1.75]">
               <span className="text-white">{site?.venue}</span><br />{site?.address1}<br />{site?.address2}
             </address>
-            <p className="mt-4 text-[14.5px] leading-[1.75]">Sunday 10:00am<br />Wednesday 6:00pm</p>
+            <p className="mt-4 text-[14.5px] leading-[1.75]">Sunday 10:00am<br />Wednesday 6:00pm<br />Last Friday 10:00pm (Zoom)</p>
             <a href={site?.mapsUrl} target="_blank" rel="noopener noreferrer" className="link-rule mt-4 inline-block text-[14px] text-gold-bright">Get directions</a>
           </div>
         </div>
@@ -63,7 +63,8 @@ export default function Footer({ site }) {
         <div className="flex flex-col gap-3 py-7 text-[13px] text-white/45 md:flex-row md:items-center md:justify-between">
           <span>© {year} {site?.name}. A parish of the Redeemed Christian Church of God.</span>
           <span className="flex gap-6">
-            <a href={`tel:${site?.officeTel}`} className="hover:text-white">Parish office {site?.office}</a>
+            <a href={`tel:${site?.landlineTel}`} className="hover:text-white">Church {site?.landline}</a>
+            <a href={`tel:${site?.officeTel}`} className="hover:text-white">Office {site?.office}</a>
             <Link href="/contact" className="hover:text-white">Safeguarding</Link>
             <Link href="/admin" className="hover:text-white">Admin</Link>
           </span>

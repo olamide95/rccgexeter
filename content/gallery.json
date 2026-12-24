@@ -1,62 +1,72 @@
 [
   {
-    "id": "g-0",
-    "src": "/media/images/gallery-0.jpg",
-    "caption": "Sunday Worship"
+    "id": "g-01",
+    "src": "/media/images/g-01.jpg",
+    "caption": "Praise and worship"
   },
   {
-    "id": "g-1",
-    "src": "/media/images/gallery-1.jpg",
-    "caption": "Children's Church"
+    "id": "g-02",
+    "src": "/media/images/g-02.jpg",
+    "caption": "The choir ministering"
   },
   {
-    "id": "g-2",
-    "src": "/media/images/gallery-2.jpg",
-    "caption": "Choir & Worship Team"
+    "id": "g-03",
+    "src": "/media/images/g-03.jpg",
+    "caption": "Sunday service"
   },
   {
-    "id": "g-3",
-    "src": "/media/images/gallery-3.jpg",
-    "caption": "Community Outreach Day"
+    "id": "g-04",
+    "src": "/media/images/g-04.jpg",
+    "caption": "Fellowship after service"
   },
   {
-    "id": "g-4",
-    "src": "/media/images/gallery-4.jpg",
-    "caption": "Youth Night"
+    "id": "g-05",
+    "src": "/media/images/g-05.jpg",
+    "caption": "Members of the parish"
   },
   {
-    "id": "g-5",
-    "src": "/media/images/gallery-5.jpg",
-    "caption": "Baptism Service"
+    "id": "g-06",
+    "src": "/media/images/g-06.jpg",
+    "caption": "Sunday at Glory of God Parish"
   },
   {
-    "id": "g-6",
-    "src": "/media/images/gallery-6.jpg",
-    "caption": "Women's Fellowship"
+    "id": "g-07",
+    "src": "/media/images/g-07.jpg",
+    "caption": "Our church family"
   },
   {
-    "id": "g-7",
-    "src": "/media/images/gallery-7.jpg",
-    "caption": "Thanksgiving Sunday"
+    "id": "g-08",
+    "src": "/media/images/g-08.jpg",
+    "caption": "Fellowship"
   },
   {
-    "id": "g-8",
-    "src": "/media/images/gallery-8.jpg",
-    "caption": "Holy Ghost Night"
-  },
-  {
-    "id": "g-9",
-    "src": "/media/images/gallery-9.jpg",
-    "caption": "Welcome Team"
+    "id": "g-09",
+    "src": "/media/images/g-09.jpg",
+    "caption": "The congregation"
   },
   {
     "id": "g-10",
-    "src": "/media/images/gallery-10.jpg",
-    "caption": "Prayer Band"
+    "src": "/media/images/g-10.jpg",
+    "caption": "A full house"
   },
   {
     "id": "g-11",
-    "src": "/media/images/gallery-11.jpg",
-    "caption": "Harvest Celebration"
+    "src": "/media/images/g-11.jpg",
+    "caption": "RCCG Glorious Women Exeter"
+  },
+  {
+    "id": "g-12",
+    "src": "/media/images/g-12.jpg",
+    "caption": "The women's ministry"
+  },
+  {
+    "id": "g-13",
+    "src": "/media/images/g-13.jpg",
+    "caption": "Men of Glory Fellowship"
+  },
+  {
+    "id": "g-15",
+    "src": "/media/images/g-15.jpg",
+    "caption": "Sunday fellowship"
   }
 ]

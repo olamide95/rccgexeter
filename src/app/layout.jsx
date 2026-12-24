@@ -15,7 +15,7 @@ export const metadata = {
   icons: { icon: "/brand/logo.png" }
 };
 
-export const viewport = { width: "device-width", initialScale: 1, viewportFit: "cover", themeColor: "#15130f" };
+export const viewport = { width: "device-width", initialScale: 1, viewportFit: "cover", themeColor: "#121735" };
 
 export default async function RootLayout({ children }) {
   const { site, media } = await getContent();

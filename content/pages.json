@@ -3,206 +3,312 @@
     "kicker": "The Redeemed Christian Church of God",
     "heading": "You Have Found The Right Family",
     "lede": "A Spirit-filled parish in the heart of Exeter — preaching Christ, raising disciples and opening our doors to every person, every nation, every story.",
-    "welcomeHeading": "Commissioned to preach Christ — and to meet real needs.",
-    "welcomeHighlight": "meet real needs.",
+    "welcomeHeading": "Your seat is reserved at RCCG Glory of God Parish — come and meet the right family of God's worshippers.",
+    "welcomeHighlight": "the right family of God's worshippers.",
     "welcomeBody": [
-      "Glory of God Parish is an arm of the Redeemed Christian Church of God, commissioned by God to preach the Gospel of our Lord Jesus Christ and to raise followers who will do the will of God.",
-      "Beyond that calling, we are sent to meet the physical needs of the people of Exeter and its environs — regardless of anyone's past or present experience. If you are hungry to know more about God and to fulfil your destiny in Christ, this is the right place of worship for you."
+      "Glory of God Parish Exeter is an arm of the RCCG, commissioned by God to preach the Gospel of our Lord Jesus Christ and to raise followers who will do the will of God — and to meet the physical needs of the people of Exeter and its environs, regardless of past or present experiences.",
+      "If you are hungry to know more about God and to fulfil your destiny in Christ, this is the right place of worship for you."
     ],
-    "confession": "He shall bless my bread and my water, and He will take away sickness from me. The number of my days I will fulfil. I shall not die, but live to declare the works of God.",
-    "confessionRef": "Our Confession 2026 — Exodus 23:25–26",
+    "confession": "As I serve the Lord my God this year, He shall bless my bread and my water, and He will take away sickness from me. I shall not experience miscarriage nor be barren. The number of my days I will fulfil. I shall not die but live to declare the works of God.",
+    "confessionRef": "Our confession for 2026 — Exodus 23:25–26",
     "slides": [
       {
         "kicker": "Glory of God Parish, Exeter",
-        "title": "You have found *the right family.*",
-        "text": "A Spirit-filled parish in the heart of Exeter — preaching Christ, raising disciples and opening our doors to every person, every nation, every story.",
+        "title": "Worship. Word. *Warmth.*",
+        "text": "A Spirit-filled parish of the Redeemed Christian Church of God at Glory House, Northernhay Street — and your seat is reserved.",
         "ctaLabel": "Plan your visit",
         "ctaHref": "/contact",
-        "image": "/media/images/hero-poster.jpg",
-        "video": "/media/video/hero.mp4"
+        "image": "/media/images/hero-1.jpg"
       },
       {
-        "kicker": "Sunday worship · 10:00am",
-        "title": "Come as you are. *Leave changed.*",
-        "text": "Worship, the word and communion on first Sundays — with children's church alongside. Doors open half an hour before.",
+        "kicker": "Every Sunday · 10:00am",
+        "title": "You have found *the right family.*",
+        "text": "Praise, worship and the word every Sunday, with Sunday School, children's and youth church, and Thanksgiving on the first Sunday of the month.",
         "ctaLabel": "Service times",
         "ctaHref": "/#services",
-        "image": "/media/images/band-1.jpg"
+        "image": "/media/images/hero-2.jpg"
       },
       {
-        "kicker": "Watch live",
+        "kicker": "Live on Zoom, Facebook & YouTube",
         "title": "Wherever you are, *there is a seat.*",
-        "text": "Every Sunday and Wednesday service is streamed live, then kept in the archive for you to watch again.",
-        "ctaLabel": "Watch the service",
+        "text": "Join our Sunday and Wednesday services online — Zoom meeting ID 759 294 3088 — or catch up on YouTube.",
+        "ctaLabel": "Watch live",
         "ctaHref": "/live",
-        "image": "/media/images/sermon-thumb.jpg"
+        "image": "/media/images/hero-3.jpg"
       },
       {
         "kicker": "24/7 prayer line",
         "title": "Someone is always *ready to pray.*",
-        "text": "Our prayer band stands in the gap day and night. Call the prayer line or send a request — someone will reply.",
+        "text": "Our prayer support team stands ready day and night. Call +44 (0) 758 6652 533 or send a request.",
         "ctaLabel": "Send a prayer request",
         "ctaHref": "/prayer",
-        "image": "/media/images/band-2.jpg"
+        "image": "/media/images/hero-4.jpg"
       }
     ]
   },
   "about": {
     "heading": "A church *commissioned for this city.*",
-    "lede": "Who we are, what we believe, and the mandate we carry in Exeter and beyond.",
-    "storyHeading": "An arm of the Redeemed Christian Church of God",
+    "lede": "An arm of the Redeemed Christian Church of God, worshipping in Exeter since 2008.",
+    "storyHeading": "About Glory of God Parish",
     "storyBody": [
-      "Glory of God Parish, Exeter is commissioned by God to preach the Gospel of our Lord Jesus Christ and to raise followers who will do the will of God.",
-      "Apart from that goal, we are also commissioned to meet the physical needs of the inhabitants of Exeter and its environs — regardless of past or present experiences and situations. Whoever walks through our doors is met as family, not as a stranger.",
-      "If you are hungry to know more about God and to fulfil your destiny in Christ, this is the right place of worship for you, and for everyone desiring a closer, deeper relationship with God through Jesus Christ."
+      "Glory of God Parish Exeter is an arm of the Redeemed Christian Church of God, commissioned by God to preach the Gospel of our Lord Jesus Christ and to raise followers (Christians) that will do the will of God.",
+      "Apart from the church's goal, Glory of God Parish is also commissioned to meet the physical needs of the inhabitants of Exeter and its environs, regardless of past or present experiences and situations.",
+      "If you are hungry to know more about God and fulfil your destiny in Christ, Glory of God Parish is the right place of worship for you — and for everyone desiring a closer and deeper relationship with God through Jesus Christ. Join us at one of our services and you will be glad you have found the right family of God's worshippers."
     ],
+    "rccg": "The Redeemed Christian Church of God, founded in 1952, has Pastor E. A. Adeboye as its General Overseer. It is a Bible-believing church with a vision to spread the Word of God to the ends of the earth, and it has grown to tens of thousands of parishes across Africa, Europe, Asia, the Americas and Australia.",
     "mandate": [
       {
-        "label": "First",
+        "label": "Vision",
         "title": "To make heaven.",
-        "body": "Everything else follows from this. We are a people being prepared for eternity, and we take that preparation seriously.",
-        "image": "/media/images/gallery-6.jpg"
+        "body": "To accomplish this, holiness will be our lifestyle.",
+        "image": "/media/images/g-01.jpg"
       },
       {
-        "label": "Second",
-        "title": "To take as many people with us as possible.",
-        "body": "Nobody is written off. We share what we have received — in Exeter, across the UK and beyond.",
-        "image": "/media/images/gallery-8.jpg"
+        "label": "Mission",
+        "title": "To take as many people with us.",
+        "body": "We reach out in love to everyone in Exeter and beyond with the good news of Jesus Christ.",
+        "image": "/media/images/g-03.jpg"
       },
       {
-        "label": "Third",
-        "title": "A member of the RCCG in every family of all nations.",
-        "body": "A worldwide mandate worked out one household at a time — which is why the door here is open to yours.",
-        "image": "/media/images/gallery-10.jpg"
+        "label": "Mission",
+        "title": "To have a member of RCCG in every family of all nations.",
+        "body": "We plant churches within five minutes' driving distance in every city and town of developed countries, and pursue this until every nation is reached for the Lord Jesus Christ.",
+        "image": "/media/images/g-10.jpg"
+      }
+    ],
+    "values": [
+      {
+        "t": "The pursuit of God",
+        "b": "We thirst for His presence and to know more of Him through private and public worship, the Word and prayer.",
+        "r": "Psalm 42:1–2"
+      },
+      {
+        "t": "Christlikeness",
+        "b": "We want to be like our Lord and Saviour in all conduct, serving people with compassion under the anointing of the Holy Spirit.",
+        "r": "Ephesians 5:2"
+      },
+      {
+        "t": "Godly family life",
+        "b": "Parents who live as examples and cultivate the spiritual, emotional and social growth of their children.",
+        "r": "Proverbs 22:6"
+      },
+      {
+        "t": "Marital fidelity",
+        "b": "Husband and wife depending on each other for spiritual, emotional and intimate needs.",
+        "r": "Hebrews 13:4"
+      },
+      {
+        "t": "Purposeful singleness",
+        "b": "The uniqueness of being single used to bless the church.",
+        "r": "1 Corinthians 7:32–34"
+      },
+      {
+        "t": "The Church as the body of Christ",
+        "b": "We seek its good, growth and prosperity.",
+        "r": "Matthew 16:18"
+      },
+      {
+        "t": "Every member",
+        "b": "Treating one another with respect and courtesy irrespective of gender, social or physical status.",
+        "r": "John 13:35"
+      },
+      {
+        "t": "The mercy of God",
+        "b": "Recognising in humility that all goodness we receive is the result of His mercies — and extending mercy to others.",
+        "r": "Lamentations 3:22–23"
+      },
+      {
+        "t": "Giving",
+        "b": "Giving ourselves first to the kingdom of God, and giving from a willing and cheerful heart.",
+        "r": "Luke 6:38"
+      },
+      {
+        "t": "Integrity",
+        "b": "Conducting our affairs truthfully and honestly so the gospel suffers no reproach.",
+        "r": "Ephesians 4:15"
+      },
+      {
+        "t": "Servant leadership",
+        "b": "Leaders who serve as Christ did — selflessly, not for profit or self-glorification.",
+        "r": "John 13:13–15"
+      },
+      {
+        "t": "Unity, simplicity and modesty",
+        "b": "One body with all who believe; nothing done for effect; generous in speech and firm in conviction.",
+        "r": "Ephesians 4:3–6"
       }
     ],
     "faith": [
       {
-        "q": "God the father",
-        "a": "God the Father is the Creator of heaven and earth. He made man in His own image and after His own likeness. He is eternal — no beginning and no end; omnipresent — everywhere, all the time; omnipotent — all-powerful; omniscient — all-knowing; and holy."
+        "q": "The Bible",
+        "a": "We believe the entire Scripture, Old and New Testament, is written by the inspiration of the Holy Spirit, and is the written and revealed will of God. — 2 Timothy 3:16–17"
       },
       {
-        "q": "The Holy trinity",
-        "a": "We believe in the Holy Trinity: God the Father, God the Son, and God the Holy Spirit. Three in One — distinct in person, one in essence, eternally united in purpose and love."
+        "q": "God the Father",
+        "a": "There is only one God, the Creator of heaven and earth, of all things visible and invisible. He made man in His own image; He is eternal, omnipresent, omnipotent, omniscient and holy."
       },
       {
-        "q": "The Holy scriptures",
-        "a": "We believe that the entire Scripture, both Old and New Testament, is written by the inspiration of the Holy Spirit — 2 Timothy 3:16–17 — and is the final authority for faith, doctrine and daily living."
-      },
-      {
-        "q": "Salvation through Jesus Christ",
-        "a": "We believe that salvation comes by grace, through faith in the finished work of Jesus Christ — His death, burial and resurrection — offered freely to every person who will receive it."
+        "q": "Jesus Christ",
+        "a": "He is the Son of God, who took away our sins, the Saviour of the world, born of the Virgin Mary — God revealed in the flesh. We believe in His death on the cross and His resurrection, by which He brought redemption."
       },
       {
         "q": "The Holy Spirit",
-        "a": "We believe in the person and work of the Holy Spirit: the baptism of the Holy Spirit with the evidence of speaking in other tongues, and the gifts of the Spirit operating in the Church today."
+        "a": "The third Person of the Trinity, with the same power and glory as the Father and the Son. He teaches, regenerates, sanctifies, and endows believers with gifts and power."
       },
       {
-        "q": "The Church and the great commission",
-        "a": "We believe the Church is the body of Christ, called to worship, to make disciples of all nations, to care for the poor and the stranger, and to look for the return of our Lord Jesus Christ."
+        "q": "The Holy Trinity",
+        "a": "God the Father, God the Son and God the Holy Spirit — three Persons, one God."
+      },
+      {
+        "q": "Repentance and new birth",
+        "a": "Repentance is godly sorrow for sin with the decision to abstain from it. Justification is God's grace by which we are cleansed from sin and stand before Him as though we had never sinned."
+      },
+      {
+        "q": "Sanctification",
+        "a": "A further work of grace by which, through faith in the blood of Jesus, our souls are progressively and completely cleansed."
+      },
+      {
+        "q": "Water baptism",
+        "a": "By immersion, in the name of the Father, the Son and the Holy Ghost — an outward sign of true repentance and of being joined with Christ in His death, burial and resurrection."
+      },
+      {
+        "q": "Baptism of the Holy Spirit",
+        "a": "The promise of the Father to all born-again believers, as the apostles received it at Pentecost."
+      },
+      {
+        "q": "Prayer and divine healing",
+        "a": "We are commanded to pray without ceasing, in the name of Jesus. By His stripes we are healed — through prayer, agreement, the laying on of hands and the anointing of the elders."
+      },
+      {
+        "q": "Holy Communion",
+        "a": "Instituted by our Lord Jesus Christ, who commanded all Christians to share the bread and wine regularly until He comes again."
+      },
+      {
+        "q": "The second coming of Christ",
+        "a": "Jesus will return in physical form, visible to all, first to receive His saints and then to judge the earth and reign."
+      }
+    ],
+    "origin": [
+      "In July 1909 a son was born into the Akindayomi family of Ondo State, Nigeria. Josiah Akindayomi's search for \"the God who created the earth and everyone on it\" led him to Christ. In 1952 he began a house fellowship at Willoughby Street, Ebute-Metta, Lagos, called the Glory of God Fellowship — nine members at first, growing quickly as news of miracles spread.",
+      "In a vision, the words \"The Redeemed Christian Church of God\" were given to him — and though he could not read or write, he was supernaturally able to write them down. God promised that the church would go to the ends of the earth, and established a covenant to meet all its needs if its members served Him faithfully.",
+      "In 1973 a young mathematics lecturer at the University of Lagos, Enoch Adejare Adeboye, joined the church. Ordained in 1975, he succeeded Pa Akindayomi in 1981 — since when the church has spread to nations across every continent."
+    ],
+    "nextSteps": [
+      {
+        "t": "Becoming a member",
+        "b": "We are a friendly and welcoming parish where everyone is treated with respect. Our membership is diverse and our doors are always open to new members — get in touch through the contact form, by phone, or simply come along."
+      },
+      {
+        "t": "Baptismal class",
+        "b": "Special classes are conducted for those who wish to be baptised, covering the fundamental beliefs of the Christian faith. Written manuals are provided for every candidate."
+      },
+      {
+        "t": "Festival of Life",
+        "b": "Established in 1996 as a Christian charity, Festival of Life advances the Christian faith by impacting lives and transforming communities, through events held twice a year in the UK."
       }
     ]
   },
   "leadership": {
-    "heading": "The people *you will meet.*",
-    "lede": "Shepherds with a mandate to help God's people discover, develop and fulfil their God-given assignment.",
+    "heading": "Shepherds with *a mandate.*",
+    "lede": "Our pastors help God's people discover, develop and fulfil their God-given assignment.",
     "parishPastors": {
       "name": "Pastor & Pastor (Mrs) Odewunmi",
+      "role": "Pastors in charge, RCCG Glory of God Parish, Exeter",
       "quote": "Grace and peace be multiplied unto you from the God of our Lord Jesus Christ.",
       "body": [
-        "In the kingdom of God, nothing just happens; the steps of the righteous are ordered by the Lord. As you are visiting this page, be rest assured that Jesus brought you here to remind you that His plans for you are of peace, and not of evil, to give you an expected end.",
+        "In the kingdom of God, nothing just happens; the steps of the righteous are ordered by the Lord. As you are visiting this page, be rest assured that Jesus brought you here to remind you that His plans for you are of peace, and not of evil, to give you an expected end. For surely there is an end, and the expectation of the righteous shall not be cut short.",
         "Pastor & Pastor (Mrs) Odewunmi are lovers of God with a mandate to help God's people discover, develop and fulfil their God-given assignment."
-      ]
+      ],
+      "prayer": "Lord Jesus, I come to you today. I confess my sins and forsake them. Forgive me of my sins. Make me one of yours and send your Holy Spirit to me. Amen."
     },
     "generalOverseer": {
       "name": "Pastor E. A. Adeboye & Pastor (Mrs) Folu Adeboye",
-      "lede": "The life of Enoch Adejare Adeboye is a fulfilment of Zechariah 4:10 — despise not the day of small beginnings.",
+      "role": "General Overseer, RCCG worldwide",
+      "lede": "The life of Enoch Adejare Adeboye is a fulfilment of Zechariah 4:10 — \"Despise not the day of small beginnings.\"",
       "body": [
-        "Born in 1942 into a humble family in the village of Ifewara, Osun State, in south-western Nigeria, Pastor Adeboye often humorously states that his family was so poor that even the poor people called them poor. He unashamedly tells his congregation that he never owned a pair of shoes until he was eighteen years of age.",
-        "Today he serves as spiritual head of a church family present in more than 190 nations — a living testimony that God delights to lift the lowly."
+        "Born in 1942 into a humble family in the village of Ifewara, Osun State, in south-western Nigeria, Pastor Adeboye often humorously says his family was so poor that even the poor people called them poor — and that he never owned shoes until he was eighteen.",
+        "A lecturer in mathematics at the University of Lagos, he joined the Redeemed Christian Church of God in 1973, was ordained in 1975, and has led the church as General Overseer since 1981."
       ]
     }
   },
   "give": {
     "heading": "For God loves *a cheerful giver.*",
-    "lede": "Your giving keeps the doors of Glory House open and sends the gospel further than this parish could reach alone.",
+    "lede": "Give, and it will be given to you — a good measure, pressed down, shaken together and running over. (Luke 6:38)",
     "uses": [
       {
-        "title": "Keeping the doors open",
-        "body": "Rent, heating, insurance and the running of Glory House week by week.",
-        "tag": "The building",
-        "image": "/media/images/gallery-9.jpg"
+        "title": "The house of God",
+        "body": "Keeping Glory House open and running for worship, prayer and fellowship every week.",
+        "tag": "Worship",
+        "image": "/media/images/g-04.jpg"
       },
       {
-        "title": "Caring for the city",
-        "body": "Food, practical help and emergency support for people across Exeter.",
+        "title": "Meeting needs in Exeter",
+        "body": "Our commission to meet the physical needs of the people of Exeter and its environs.",
         "tag": "Outreach",
-        "image": "/media/images/gallery-11.jpg"
+        "image": "/media/images/g-07.jpg"
       },
       {
-        "title": "Missions beyond devon",
-        "body": "Supporting the wider RCCG mission field and church planting beyond this city.",
-        "tag": "Missions",
-        "image": "/media/images/gallery-2.jpg"
-      },
-      {
-        "title": "Children & youth",
-        "body": "Materials, training and safe spaces for the next generation of the parish.",
-        "tag": "Next generation",
-        "image": "/media/images/gallery-0.jpg"
+        "title": "The next generation",
+        "body": "Sunday School, children's and youth ministries that raise young people in the way of the Lord.",
+        "tag": "Children & youth",
+        "image": "/media/images/g-06.jpg"
       }
     ]
   },
   "weeklyRhythm": [
     {
-      "q": "Sunday — worship service, 10:00am",
-      "a": "Praise, worship, the preached word and communion on the first Sunday of each month. Children's church runs alongside for ages 3–11, and teens meet in the upper room."
+      "q": "Every Sunday — worship service, 10:00am",
+      "a": "Praise, worship and the preached word at Glory House. Sunday School runs from 10:00 to 10:45am, with children's and youth church alongside the service."
     },
     {
-      "q": "Wednesday — midweek service, 6:00pm",
-      "a": "Bible study, corporate prayer and testimony. A smaller, more conversational evening — an easy place to start if Sunday feels like a big first step."
+      "q": "First Sunday — Thanksgiving service, 10:00am",
+      "a": "On the first Sunday of every month the whole parish gathers to give thanks to God for His faithfulness."
     },
     {
-      "q": "Friday — digging deep, 7:00pm",
-      "a": "A study series working verse by verse through a book of Scripture, currently in Romans."
+      "q": "Every Wednesday — midweek service, 6:00pm",
+      "a": "Bible study and prayer, at Glory House and online on Zoom (meeting ID 759 294 3088), Facebook and YouTube."
     },
     {
-      "q": "First saturday — Holy ghost service, 6:30pm",
-      "a": "An extended evening of worship, the word and prayer, in step with parishes across the RCCG family."
+      "q": "Last Friday — night vigil, 10:00pm to 1:00am",
+      "a": "A monthly night of prayer and worship, held online on Zoom."
+    },
+    {
+      "q": "Weekly — prayer team",
+      "a": "Our prayer champions and intercessors meet once a week to pray for the vision of the church and the requests of members. You are welcome to join."
+    },
+    {
+      "q": "Through the week — house fellowships",
+      "a": "Small groups meeting in members' homes across Exeter to share the Word, learn discipleship and practise their faith together."
     }
   ],
   "startHere": [
     {
       "title": "New here?",
-      "body": "What to expect on your first Sunday, where to park, and what happens with your children.",
+      "body": "Our doors are always open. Find out what to expect on a Sunday, how to find us and our free bus pickup around Exeter.",
       "tag": "Plan your visit",
-      "href": "/about",
-      "image": "/media/images/gallery-1.jpg",
-      "icon": "home"
+      "href": "/contact",
+      "image": "/media/images/g-07.jpg"
     },
     {
-      "title": "Find your people",
-      "body": "Twelve ministries for children, teens, students, women, men and families.",
-      "tag": "Explore ministries",
-      "href": "/ministries",
-      "image": "/media/images/gallery-5.jpg",
-      "icon": "people"
+      "title": "Become a member",
+      "body": "A friendly, welcoming and diverse parish where everyone is treated with respect — we would love you to belong.",
+      "tag": "Membership",
+      "href": "/about#next-steps",
+      "image": "/media/images/g-08.jpg"
     },
     {
-      "title": "Catch the word",
-      "body": "Every message streamed live and archived, so you never miss a Sunday.",
-      "tag": "Watch sermons",
-      "href": "/sermons",
-      "image": "/media/images/gallery-3.jpg",
-      "icon": "music"
+      "title": "Baptismal classes",
+      "body": "Classes for those seeking baptism, covering the fundamental beliefs of the Christian faith, with written manuals provided.",
+      "tag": "Baptism",
+      "href": "/about#next-steps",
+      "image": "/media/images/g-05.jpg"
     },
     {
       "title": "Need prayer?",
-      "body": "Our prayer band stands in the gap day and night. Send a request any time.",
-      "tag": "Request prayer",
+      "body": "Our 24/7 prayer support team is ready to pray with you. Leave a request or call the prayer line any time.",
+      "tag": "Prayer",
       "href": "/prayer",
-      "image": "/media/images/gallery-7.jpg",
-      "icon": "cross"
+      "image": "/media/images/g-09.jpg"
     }
   ]
 }

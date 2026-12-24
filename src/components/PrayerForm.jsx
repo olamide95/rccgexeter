@@ -79,7 +79,7 @@ export default function PrayerForm({ compact = false }) {
       </div>
       <label className="flex items-start gap-3 text-[14.5px] text-graphite">
         <input type="checkbox" checked={form.confidential} onChange={set("confidential")}
-          className="mt-1 size-4 accent-[#b07d1c]" />
+          className="mt-1 size-4 accent-[#3f3f95]" />
         <span>Keep this confidential — share it only with the pastors, not the wider prayer band.</span>
       </label>
       {status.text ? <p className="fstatus show">{status.text}</p> : null}

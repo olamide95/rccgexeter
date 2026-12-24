@@ -11,10 +11,10 @@ export default async function GivePage() {
   const g = c.pages.give || {};
   const bank = c.site.giving || {};
   const rows = [
-    { t: "Account name", v: bank.accountName, d: "Bank transfer or standing order" },
+    { t: "Bank", v: bank.bank, d: "Bank transfer or standing order" },
     { t: "Sort code", v: bank.sortCode, d: "UK domestic transfers" },
-    { t: "Account number", v: bank.accountNumber, d: "Please add your name as the reference" },
-    { t: "Gift Aid", v: bank.giftAid, d: "UK taxpayers can add 25p to every £1 given" },
+    { t: "Account number", v: bank.accountNumber, d: "Use your name as the reference" },
+    { t: "IBAN", v: bank.iban, d: "For transfers from outside the UK" },
   ];
   return (
     <>
@@ -28,7 +28,7 @@ export default async function GivePage() {
                 className="border-b border-rule py-9 pr-6 lg:border-b-0 lg:border-r lg:pl-8 lg:first:pl-0 lg:last:border-r-0">
                 <dt className="t-label text-gold">{r.t}</dt>
                 <dd>
-                  <span className="t-title t-figure mt-4 block text-[clamp(24px,2.2vw,32px)] text-ink">{r.v}</span>
+                  <span className="t-title t-figure mt-4 block break-words text-[clamp(22px,2vw,30px)] text-ink">{r.v}</span>
                   <span className="mt-3 block text-[14px] text-graphite">{r.d}</span>
                 </dd>
               </div>
