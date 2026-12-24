@@ -202,11 +202,23 @@ Create a free account at [resend.com](https://resend.com), verify your domain, t
 
 ```
 RESEND_API_KEY=re_xxxxxxxx
-PRAYER_TO_EMAIL=prayer@rccgexeter.org
-PRAYER_FROM_EMAIL=website@rccgexeter.org
+SITE_FROM_EMAIL=website@rccgexeter.org     # a verified sender in Resend
+PRAYER_TO_EMAIL=prayer@rccgexeter.org      # prayer requests
+PASTOR_EMAIL=pastor@rccgexeter.org         # confidential prayer + "speak to a pastor"
+ENQUIRY_TO_EMAIL=office@rccgexeter.org     # visits, membership, occasions, giving, general
+BUS_TO_EMAIL=transport@rccgexeter.org      # bus pick-up requests
+AUTO_REPLY=true                            # send the person a "we've received it" email
 ```
 
-Leave `RESEND_API_KEY` blank and requests are simply stored.
+Each address can be a comma-separated list. Any you leave blank fall back to
+`ENQUIRY_TO_EMAIL`, then `PRAYER_TO_EMAIL`. Leave `RESEND_API_KEY` blank and messages are
+simply stored in **Admin → Inbox**. The old `PRAYER_FROM_EMAIL` still works as the sender.
+
+### Enquiries inbox
+Every form on the site (Contact page and Prayer page) lands in **Admin → Inbox**, sorted
+by type: Prayer, Visit, Bus pick-up, Pastoral, Membership, Occasion, Giving, Enquiry.
+Each message has a status, one-tap **Reply by email / WhatsApp / Call** buttons, private
+notes for the team, Archive, and CSV export.
 
 ---
 

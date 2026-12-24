@@ -2,8 +2,8 @@
 import { useState } from "react";
 
 const SUBJECTS = [
-  "A prayer request", "Planning my first visit", "Joining a ministry",
-  "Becoming a member", "Giving and Gift Aid", "Something else"
+  "General prayer", "Healing & health", "Family & marriage", "Work & finances",
+  "Direction & guidance", "Salvation of a loved one", "Thanksgiving / testimony"
 ];
 
 export default function PrayerForm({ compact = false }) {
@@ -32,7 +32,7 @@ export default function PrayerForm({ compact = false }) {
       const res = await fetch("/api/prayer", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(form)
+        body: JSON.stringify({ ...form, kind: "prayer", topic: form.subject })
       });
       const data = await res.json();
       if (!res.ok) throw new Error(data.error || "Something went wrong");
@@ -66,7 +66,7 @@ export default function PrayerForm({ compact = false }) {
           <input id="pf-phone" type="tel" autoComplete="tel" value={form.phone} onChange={set("phone")} />
         </div>
         <div className="field">
-          <label htmlFor="pf-subject">What is this about?</label>
+          <label htmlFor="pf-subject">Prayer topic</label>
           <select id="pf-subject" value={form.subject} onChange={set("subject")}>
             {SUBJECTS.map((s) => <option key={s}>{s}</option>)}
           </select>

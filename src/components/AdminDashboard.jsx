@@ -1,16 +1,33 @@
 "use client";
 import { useEffect, useState, useCallback } from "react";
-import MediaUploader from "./MediaUploader";
+import FormEditor from "./FormEditor";
+import AdminInbox from "./AdminInbox";
 
 const TABS = [
-  ["prayer", "Prayer Requests"], ["site", "Site Settings"], ["media", "Photos & Video"],
+  ["prayer", "Inbox"], ["site", "Site Settings"], ["media", "Photos & Video"],
   ["pages", "Page Copy"], ["ministries", "Ministries"], ["events", "Events"],
   ["sermons", "Sermons"], ["gallery", "Gallery"], ["team", "Team"],
   ["testimonies", "Testimonies"], ["blog", "Blog"]
 ];
 
+const HELP = {
+  site: "Church name, address, phone numbers, service times, social links and giving details.",
+  media: "The main photos and video used across the site. Click Upload to replace one.",
+  pages: "The headings and text on each page. Open a section to edit it.",
+  ministries: "Each ministry card on the Ministries page. Click Edit to change one, or Add new.",
+  events: "Upcoming events and the weekly programme.",
+  sermons: "Sermon videos. Paste the YouTube link and a thumbnail image.",
+  gallery: "Photos in the gallery. Upload a photo and add a caption.",
+  team: "Parish team members shown on the Leadership page. Leave empty to hide that section.",
+  testimonies: "Testimonies shown on the home page. Leave empty to hide that section.",
+  blog: "Articles on the Writing page. The web address is filled in from the title.",
+};
+
 export default function AdminDashboard({ email, local }) {
   const [tab, setTab] = useState("prayer");
+  const [data, setData] = useState(null);
+  const [dirty, setDirty] = useState(false);
+  const [raw, setRaw] = useState(false);
   const [text, setText] = useState("");
   const [requests, setRequests] = useState([]);
   const [status, setStatus] = useState("");
@@ -24,38 +41,56 @@ export default function AdminDashboard({ email, local }) {
       setRequests(data.requests || []);
       return;
     }
+    setData(null);
     const res = await fetch(`/api/admin/content?name=${name}`);
-    const data = await res.json();
-    setText(JSON.stringify(data.data, null, 2));
+    const json = await res.json();
+    setData(json.data ?? []);
+    setText(JSON.stringify(json.data, null, 2));
+    setDirty(false);
   }, []);
+
+  function change(next) { setData(next); setText(JSON.stringify(next, null, 2)); setDirty(true); setStatus(""); }
+  function switchTab(key) {
+    if (dirty && !confirm("You have unsaved changes. Leave without saving?")) return;
+    setDirty(false); setRaw(false); setTab(key);
+  }
+  useEffect(() => {
+    const warn = (e) => { if (dirty) { e.preventDefault(); e.returnValue = ""; } };
+    window.addEventListener("beforeunload", warn);
+    return () => window.removeEventListener("beforeunload", warn);
+  }, [dirty]);
 
   useEffect(() => { load(tab); }, [tab, load]);
 
   async function save() {
-    let parsed;
-    try { parsed = JSON.parse(text); }
-    catch (err) { setStatus(`Not valid JSON — ${err.message}`); return; }
+    let parsed = data;
+    if (raw) {
+      try { parsed = JSON.parse(text); }
+      catch (err) { setStatus(`Not valid JSON: ${err.message}`); return; }
+    }
     setBusy(true);
     const res = await fetch("/api/admin/content", {
       method: "PUT", headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ name: tab, data: parsed })
     });
-    const data = await res.json().catch(() => ({}));
+    const reply = await res.json().catch(() => ({}));
     setBusy(false);
-    setStatus(res.ok ? "Saved to Firestore. The site updates on its next request." : (data.error || "Could not save."));
+    if (res.ok) { setDirty(false); setData(parsed); }
+    setStatus(res.ok ? "Saved ✓  The website is updated." : (reply.error || "Could not save."));
   }
 
-  async function mark(id, next) {
+  async function patch(id, fields) {
+    setRequests((rs) => rs.map((r) => (r.id === id ? { ...r, ...fields } : r)));
     const res = await fetch("/api/admin/prayer", {
       method: "PATCH", headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ id, status: next })
+      body: JSON.stringify({ id, ...fields })
     });
     const data = await res.json();
     setRequests(data.requests || []);
   }
 
   async function remove(id) {
-    if (!confirm("Delete this request permanently?")) return;
+    if (!confirm("Delete this message permanently? Archiving keeps a record instead.")) return;
     const res = await fetch("/api/admin/prayer", {
       method: "DELETE", headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ id })
@@ -78,7 +113,7 @@ export default function AdminDashboard({ email, local }) {
           <p className="pill">Parish admin</p>
           <h1 className="h-sec" style={{ fontSize: "var(--t-xl)" }}>Manage The Website</h1>
           <p className="note" style={{ marginTop: ".5rem" }}>
-            Signed in as {email}{local ? " — local mode, editing the JSON files in /content" : ""}
+            Signed in as {email}{local ? " — local preview mode" : ""}
           </p>
         </div>
         {!local && <button className="btn btn-glass" onClick={logout}>Sign Out</button>}
@@ -86,55 +121,33 @@ export default function AdminDashboard({ email, local }) {
 
       <div className="tabs">
         {TABS.map(([key, label]) => (
-          <button key={key} className={tab === key ? "on" : ""} onClick={() => setTab(key)}>
+          <button key={key} className={tab === key ? "on" : ""} onClick={() => switchTab(key)}>
             {label}{key === "prayer" && newCount ? ` (${newCount})` : ""}
           </button>
         ))}
       </div>
 
       {tab === "prayer" ? (
-        <div>
-          {!requests.length && (
-            <p className="note">No prayer requests yet. They arrive here the moment someone submits the form.</p>
-          )}
-          {requests.map((r) => (
-            <div className="pr-card" key={r.id}>
-              <div className="pr-h">
-                <span className="pr-n">{r.name}</span>
-                <span style={{ display: "flex", gap: ".5rem", alignItems: "center", flexWrap: "wrap" }}>
-                  {r.confidential ? <span className="pr-tag">Confidential</span> : null}
-                  <span className="pr-tag">{r.status}</span>
-                  <span className="note">{new Date(r.createdAt).toLocaleString("en-GB")}</span>
-                </span>
-              </div>
-              <p className="note" style={{ marginTop: ".4rem" }}>
-                {r.subject} — <a href={`mailto:${r.email}`} style={{ color: "#8f6514" }}>{r.email}</a>
-                {r.phone ? ` — ${r.phone}` : ""}
-              </p>
-              <p className="pr-m">{r.message}</p>
-              <div className="toolbar">
-                {r.status !== "praying" && <button className="btn btn-glass" onClick={() => mark(r.id, "praying")}>Mark Praying</button>}
-                {r.status !== "answered" && <button className="btn btn-gold" onClick={() => mark(r.id, "answered")}>Mark Answered</button>}
-                <button className="btn btn-glass" onClick={() => remove(r.id)}>Delete</button>
-              </div>
-            </div>
-          ))}
-        </div>
+        <AdminInbox items={requests} onPatch={patch} onDelete={remove} />
       ) : (
         <div>
-          {tab === "media" && <MediaUploader />}
-          <p className="note">
-            Editing the <b style={{ color: "#fff" }}>{tab}</b> document. Change the values, keep the
-            structure, then save. Image paths can be a Storage URL or a local path such as
-            /media/images/welcome.jpg
-          </p>
-          <div className="field" style={{ marginTop: "1rem" }}>
-            <textarea className="json" value={text} onChange={(e) => setText(e.target.value)} spellCheck={false} />
-          </div>
-          <div className="toolbar">
-            <button className="btn btn-gold" onClick={save} disabled={busy}>{busy ? "Saving…" : "Save Changes"}</button>
-            <button className="btn btn-glass" onClick={() => load(tab)}>Discard</button>
-            {status ? <span className="note">{status}</span> : null}
+          <p className="note" style={{ marginBottom: "1rem" }}>{HELP[tab]}</p>
+          {data === null ? <p className="note">Loading…</p> : raw ? (
+            <div className="field">
+              <textarea className="json" value={text} onChange={(e) => { setText(e.target.value); setDirty(true); }} spellCheck={false} />
+            </div>
+          ) : (
+            <FormEditor collection={tab} value={data} onChange={change} />
+          )}
+          <div style={{ position: "sticky", bottom: 0, zIndex: 20, marginTop: "1.5rem", background: "rgba(246,245,241,.94)", backdropFilter: "blur(8px)", borderTop: "1px solid var(--color-rule)", padding: "14px 0" }}>
+            <div className="toolbar" style={{ marginTop: 0 }}>
+              <button className="btn btn-gold" onClick={save} disabled={busy || !dirty}>{busy ? "Saving…" : dirty ? "Save changes" : "All changes saved"}</button>
+              <button className="btn btn-glass" onClick={() => load(tab)} disabled={!dirty}>Discard</button>
+              {dirty && !status ? <span className="note" style={{ color: "#a3372b" }}>Unsaved changes</span> : null}
+              {status ? <span className="note">{status}</span> : null}
+              <button type="button" onClick={() => { if (raw) { try { setData(JSON.parse(text)); } catch { setStatus("Fix the JSON before switching back."); return; } } setRaw(!raw); }}
+                style={{ marginLeft: "auto", fontSize: 12, color: "var(--color-graphite-light)", textDecoration: "underline" }}>{raw ? "Back to the form" : "Advanced (raw data)"}</button>
+            </div>
           </div>
         </div>
       )}

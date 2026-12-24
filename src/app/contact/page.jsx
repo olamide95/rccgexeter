@@ -1,6 +1,6 @@
 import { getContent } from "@/lib/content";
 import PageHero from "@/components/PageHero";
-import PrayerForm from "@/components/PrayerForm";
+import ContactForm from "@/components/ContactForm";
 import { Btn, Label } from "@/components/kit";
 
 export const metadata = { title: "Contact — RCCG Glory of God Parish, Exeter" };
@@ -36,7 +36,7 @@ export default async function ContactPage() {
           <div className="md:col-span-5" data-anim="">
             <Label>Send a message</Label>
             <h2 className="t-display mt-5 text-[clamp(32px,3.8vw,54px)] text-ink">We reply <em className="text-gold">within 24 hours.</em></h2>
-            <p className="t-lede mt-6 text-graphite">Everything you write stays between you, the pastors and the prayer band.</p>
+            <p className="t-lede mt-6 text-graphite">Plan a visit, book the church bus, ask for prayer or speak to a pastor. Your message goes straight to the right person.</p>
             <div className="relative mt-10 overflow-hidden rounded-[3px] bg-ink">
               <svg viewBox="0 0 640 400" role="img" aria-label="Map showing Glory House on Northernhay Street, Exeter" className="block w-full">
                 <rect width="640" height="400" fill="#1a2049" />
@@ -60,7 +60,7 @@ export default async function ContactPage() {
             </div>
           </div>
           <div className="md:col-span-6 md:col-start-7" data-anim="">
-            <div className="rounded-[3px] border border-rule bg-chalk p-7 md:p-10"><PrayerForm /></div>
+            <div className="rounded-[3px] border border-rule bg-chalk p-7 md:p-10"><ContactForm /></div>
           </div>
         </div>
       </section>

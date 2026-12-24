@@ -15,9 +15,12 @@ export async function GET() {
 
 export async function PATCH(request) {
   try {
-    await requireAdmin();
-    const { id, status } = await request.json();
-    return NextResponse.json({ requests: await updatePrayerRequest(id, { status }) });
+    const admin = await requireAdmin();
+    const body = await request.json();
+    const patch = { updatedAt: new Date().toISOString(), updatedBy: admin.email };
+    for (const k of ["status", "notes", "assignedTo"]) if (typeof body[k] === "string") patch[k] = body[k].slice(0, 4000);
+    if (patch.status === "replied" || patch.status === "answered" || patch.status === "confirmed") patch.handledAt = patch.updatedAt;
+    return NextResponse.json({ requests: await updatePrayerRequest(body.id, patch) });
   } catch (err) {
     return NextResponse.json({ error: err.message }, { status: err.status || 500 });
   }
