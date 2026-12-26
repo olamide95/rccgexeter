@@ -23,7 +23,7 @@ export default async function PrayerPage() {
         <div className="container-grid grid gap-14 md:grid-cols-12">
           <div className="md:col-span-5" data-anim="">
             <Label>How it works</Label>
-            <h2 className="t-display mt-5 text-[clamp(32px,3.8vw,54px)] text-ink">Someone will pray, <em className="text-gold">and someone will reply.</em></h2>
+            <h2 className="t-display mt-5 text-[clamp(32px,3.8vw,54px)] text-ink">Someone will pray, <em className="grad-text">and someone will reply.</em></h2>
             <p className="t-lede mt-6 text-graphite">Every request is read by the pastors and passed to the prayer band the same day. You will hear back within 24 hours.</p>
             <ol className="mt-10 border-t border-rule">
               {steps.map(([h, b], i) => (

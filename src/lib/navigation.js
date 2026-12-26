@@ -24,7 +24,7 @@ export const navigation = [
     intro: "Every service streamed live and kept for you to revisit.",
     image: "sermonThumb",
     links: [
-      { label: "Watch live", href: "/live", description: "Sunday 10:00am and Wednesday 6:00pm" },
+      { label: "Watch live", href: "/live", description: "Sunday 10:00am and Wednesday 6:30pm" },
       { label: "Sermons", href: "/sermons", description: "The full message archive" },
       { label: "Gallery", href: "/gallery", description: "Life at Glory House in pictures" },
     ],

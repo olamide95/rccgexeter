@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import BrandMark from "./BrandMark";
 import { usePathname } from "next/navigation";
 import { Label, Measure } from "./kit";
 
@@ -25,8 +26,7 @@ export default function Footer({ site }) {
       <div className="container-grid">
         <div className="grid gap-x-12 gap-y-14 pb-14 pt-16 md:grid-cols-12">
           <div className="md:col-span-4">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/brand/logo-white.png" alt={site?.name} className="h-12 w-auto" />
+            <BrandMark height={84} />
             <p className="mt-7 max-w-[38ch] text-[15px] leading-[1.7]">
               An arm of the Redeemed Christian Church of God, commissioned to preach the gospel of Jesus Christ and to meet the
               needs of Exeter and its environs.
@@ -55,7 +55,7 @@ export default function Footer({ site }) {
             <address className="mt-5 not-italic text-[14.5px] leading-[1.75]">
               <span className="text-white">{site?.venue}</span><br />{site?.address1}<br />{site?.address2}
             </address>
-            <p className="mt-4 text-[14.5px] leading-[1.75]">Sunday 10:00am<br />Wednesday 6:00pm<br />Last Friday 10:00pm (Zoom)</p>
+            <p className="mt-4 text-[14.5px] leading-[1.75]">Sunday 10:00am<br />Wednesday 6:30pm<br />Last Friday 10:00pm (Zoom)</p>
             <a href={site?.mapsUrl} target="_blank" rel="noopener noreferrer" className="link-rule mt-4 inline-block text-[14px] text-gold-bright">Get directions</a>
           </div>
         </div>

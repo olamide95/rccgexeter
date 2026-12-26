@@ -13,7 +13,7 @@ export default async function LivePage() {
   return (
     <>
       <PageHero crumb="Watch live" heading="Join us *from anywhere.*" image={c.media.liveThumb}
-        lede="Sunday 10:00am and Wednesday 6:00pm, London time. Wherever you are, there is a seat." />
+        lede="Sunday 10:00am and Wednesday 6:30pm, London time. Wherever you are, there is a seat." />
       <section className="bg-ink py-20 text-white md:py-28">
         <div className="container-grid">
           <Player image={c.media.liveThumb} tag="Live stream" embed={embed} href={c.site.socials?.youtube || "/sermons"} className="mx-auto max-w-[1100px]" />

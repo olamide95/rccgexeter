@@ -27,8 +27,8 @@ export default async function AboutPage() {
             </div>
           </div>
           <div className="grid gap-5 md:col-span-6 md:grid-cols-5">
-            <div className="md:col-span-3" data-anim=""><Media src={c.media.aboutStory} caption="Glory House, Northernhay Street" className="aspect-[3/4] rounded-[2px]" /></div>
-            <div className="md:col-span-2 md:mt-24" data-anim=""><Media src={c.media.about2} className="aspect-[3/4] rounded-[2px]" /></div>
+            <div className="md:col-span-3" data-anim=""><Media src={c.media.aboutStory} caption="Glory House, Northernhay Street" className="aspect-[3/4] rounded-[22px]" /></div>
+            <div className="md:col-span-2 md:mt-24" data-anim=""><Media src={c.media.about2} className="aspect-[3/4] rounded-[22px]" /></div>
           </div>
         </div>
       </section>
@@ -46,7 +46,7 @@ export default async function AboutPage() {
                   <h3 className="t-title mt-3 text-[clamp(26px,2.8vw,40px)] transition-colors group-hover:text-gold-bright">{m.title}</h3>
                 </div>
                 <p className="text-[16px] leading-relaxed text-white/65 md:col-span-4">{m.body}</p>
-                <div className="hidden overflow-hidden rounded-[2px] md:col-span-2 md:block">
+                <div className="hidden overflow-hidden rounded-[22px] md:col-span-2 md:block">
                   <Media src={m.image} className="aspect-[4/3]" imgClassName="transition-transform duration-700 group-hover:scale-105" />
                 </div>
               </li>
@@ -75,7 +75,7 @@ export default async function AboutPage() {
         <div className="container-grid grid gap-14 md:grid-cols-12">
           <div className="md:col-span-4" data-anim="">
             <Label>Statement of faith</Label>
-            <h2 className="t-display mt-5 text-[clamp(34px,4.4vw,60px)] text-ink">What we <em className="text-gold">believe.</em></h2>
+            <h2 className="t-display mt-5 text-[clamp(34px,4.4vw,60px)] text-ink">What we <em className="grad-text">believe.</em></h2>
             <p className="t-lede mt-6 text-graphite">The convictions we share with the Redeemed Christian Church of God worldwide.</p>
             {a.rccg ? <p className="mt-6 text-[15px] leading-relaxed text-graphite">{a.rccg}</p> : null}
           </div>
@@ -87,7 +87,7 @@ export default async function AboutPage() {
         <div className="container-grid grid gap-14 md:grid-cols-12">
           <div className="md:col-span-5" data-anim="">
             <Label tone="bright">How it all began</Label>
-            <h2 className="t-display mt-5 text-[clamp(34px,4.4vw,60px)]">The origin of <em className="text-gold-bright">the RCCG.</em></h2>
+            <h2 className="t-display mt-5 text-[clamp(34px,4.4vw,60px)]">The origin of <em className="grad-text">the RCCG.</em></h2>
             <div className="mt-10 grid grid-cols-3 border-t border-white/12">
               {[["1909", "Pa Akindayomi born"], ["1952", "The church is born"], ["1981", "Pastor Adeboye leads"]].map(([y, l]) => (
                 <div key={y} className="border-r border-white/12 py-6 pr-4 last:border-r-0 [&:not(:first-child)]:pl-4">

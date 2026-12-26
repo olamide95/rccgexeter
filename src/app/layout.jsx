@@ -11,8 +11,8 @@ import { BackToTop } from "@/components/Chrome";
 export const metadata = {
   title: "RCCG Glory of God Parish, Exeter",
   description:
-    "Sunday Worship 10:00am, Midweek Service Wednesday 6:00pm. Glory House, 37 Northernhay Street, Exeter EX4 3ER.",
-  icons: { icon: "/brand/logo.png" }
+    "Sunday Worship 10:00am, Midweek Service Wednesday 6:30pm. Glory House, 37 Northernhay Street, Exeter EX4 3ER.",
+  icons: { icon: "/brand/icon-192.png", apple: "/brand/icon-512.png" }
 };
 
 export const viewport = { width: "device-width", initialScale: 1, viewportFit: "cover", themeColor: "#121735" };

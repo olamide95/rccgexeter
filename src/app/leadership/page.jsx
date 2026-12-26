@@ -17,7 +17,7 @@ export default async function LeadershipPage() {
       <section className="bg-chalk py-24 md:py-32">
         <div className="container-grid grid gap-12 md:grid-cols-12">
           <div className="md:col-span-5" data-anim="">
-            <Media src={c.media.pastorOdewunmi} className="aspect-[4/5] rounded-[2px]" />
+            <Media src={c.media.pastorOdewunmi} className="aspect-[4/5] rounded-[22px]" />
           </div>
           <div className="md:col-span-6 md:col-start-7" data-anim="">
             <Label>{pp.role || "Parish pastors"}</Label>
@@ -44,7 +44,7 @@ export default async function LeadershipPage() {
       <section className="bg-limestone py-24 md:py-32">
         <div className="container-grid grid gap-12 md:grid-cols-12">
           <div className="md:order-2 md:col-span-5 md:col-start-8" data-anim="">
-            <Media src={c.media.pastorAdeboye} className="aspect-[4/5] rounded-[2px]" />
+            <Media src={c.media.pastorAdeboye} className="aspect-[4/5] rounded-[22px]" />
           </div>
           <div className="md:col-span-6" data-anim="">
             <Label>{go.role || "General Overseer, RCCG worldwide"}</Label>
@@ -64,7 +64,7 @@ export default async function LeadershipPage() {
           <div className="mt-16 grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-4">
             {c.team.map((t, i) => (
               <article key={i} data-anim="" style={{ transitionDelay: `${(i % 4) * 0.05}s` }}>
-                <Media src={t.image} className="aspect-[4/5] rounded-[2px]" />
+                <Media src={t.image} className="aspect-[4/5] rounded-[22px]" />
                 <p className="t-label mt-6 text-gold">{t.role}</p>
                 <h3 className="t-title mt-2 text-[24px] text-ink">{t.name}</h3>
                 <p className="mt-3 text-[15px] leading-relaxed text-graphite">{t.body}</p>

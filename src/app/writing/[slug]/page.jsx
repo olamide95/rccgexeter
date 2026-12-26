@@ -30,7 +30,7 @@ export default async function ArticlePage({ params }) {
           <p className="mt-8 text-[14px] text-white/50">RCCG Glory of God Parish, Exeter · {fmt(b.date)}</p>
         </div>
       </section>
-      <div className="bg-ink"><div className="container-grid max-w-[1200px]"><Media src={b.image} className="aspect-[21/9] rounded-[2px]" priority /></div></div>
+      <div className="bg-ink"><div className="container-grid max-w-[1200px]"><Media src={b.image} className="aspect-[21/9] rounded-[22px]" priority /></div></div>
       <article className="bg-limestone pb-24 pt-12 md:pb-32">
         <div className="container-grid max-w-[760px]">
           <Markdown source={b.body} className="[&>p:first-child]:mt-0 [&>p:first-child]:text-[20px] [&>p:first-child]:text-ink/80" />

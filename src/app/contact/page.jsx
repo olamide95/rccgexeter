@@ -11,7 +11,7 @@ export default async function ContactPage() {
   const blocks = [
     ["Visit us", <>{s.venue}<br />{s.address1}<br />{s.address2}<br /><a className="text-gold hover:underline" href={`tel:${s.landlineTel}`}>{s.landline}</a></>],
     ["Call us", <><a className="hover:text-gold" href={`tel:${s.prayerLineTel}`}>{s.prayerLine}</a><br /><span className="text-graphite">24/7 prayer line</span><br /><a className="hover:text-gold" href={`tel:${s.officeTel}`}>{s.office}</a><br /><span className="text-graphite">Parish office &amp; WhatsApp</span></>],
-    ["Service times", <>Sunday 10:00am<br />Wednesday 6:00pm<br />Last Friday vigil 10:00pm<br /><span className="text-graphite">Zoom ID {s.zoomId}</span></>],
+    ["Service times", <>Sunday 10:00am<br />Wednesday 6:30pm<br />Last Friday vigil 10:00pm<br /><span className="text-graphite">Zoom ID {s.zoomId}</span></>],
     ["Write to us", <><a className="hover:text-gold" href={`mailto:${s.email}`}>{s.email}</a><br /><span className="text-graphite">Correspondence:</span><br />{s.correspondence}</>],
   ];
   return (
@@ -35,7 +35,7 @@ export default async function ContactPage() {
         <div className="container-grid grid gap-14 md:grid-cols-12">
           <div className="md:col-span-5" data-anim="">
             <Label>Send a message</Label>
-            <h2 className="t-display mt-5 text-[clamp(32px,3.8vw,54px)] text-ink">We reply <em className="text-gold">within 24 hours.</em></h2>
+            <h2 className="t-display mt-5 text-[clamp(32px,3.8vw,54px)] text-ink">We reply <em className="grad-text">within 24 hours.</em></h2>
             <p className="t-lede mt-6 text-graphite">Plan a visit, book the church bus, ask for prayer or speak to a pastor. Your message goes straight to the right person.</p>
             <div className="relative mt-10 overflow-hidden rounded-[3px] bg-ink">
               <svg viewBox="0 0 640 400" role="img" aria-label="Map showing Glory House on Northernhay Street, Exeter" className="block w-full">

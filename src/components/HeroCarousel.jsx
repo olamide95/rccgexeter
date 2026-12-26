@@ -65,7 +65,8 @@ export default function HeroCarousel({ slides = [] }) {
           </motion.div>
         );
       })}
-      <div aria-hidden className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(18,23,53,0.88)_0%,rgba(18,23,53,0.55)_45%,rgba(18,23,53,0.12)_100%)]" />
+      <div aria-hidden className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(16,12,34,0.9)_0%,rgba(16,12,34,0.55)_48%,rgba(16,12,34,0.15)_100%)]" />
+      <div aria-hidden className="aurora opacity-70" />
       <div aria-hidden className="absolute inset-x-0 top-0 -z-10 h-56 bg-gradient-to-b from-ink/80 to-transparent" />
       <div aria-hidden className="absolute inset-x-0 bottom-0 -z-10 h-72 bg-gradient-to-t from-ink/90 to-transparent" />
 
@@ -74,13 +75,13 @@ export default function HeroCarousel({ slides = [] }) {
           <AnimatePresence mode="wait">
             <motion.div key={index} exit={{ opacity: 0, y: -12, transition: { duration: 0.35 } }}>
               <motion.p initial={{ opacity: 0, x: -12 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.7, ease }}
-                className="t-label flex items-center gap-3 text-gold-bright">
-                <span aria-hidden className="h-px w-10 bg-gold-bright" />{slide.kicker}
+                className="inline-flex items-center gap-3 rounded-full border border-white/15 bg-white/[0.07] py-1.5 pl-3 pr-4 text-[11px] font-[700] uppercase tracking-[.16em] text-white/85 backdrop-blur-md">
+                <span aria-hidden className="live-dot" />{slide.kicker}
               </motion.p>
               <h1 className="t-display mt-6 text-[clamp(44px,6.8vw,108px)]">
                 {words(slide.title).map((t, i) => (
                   <span key={i} className="inline-block overflow-hidden pb-[0.12em] align-bottom">
-                    <motion.span className={cn("inline-block", t.em && "italic text-white/80")}
+                    <motion.span className={cn("inline-block", t.em && "italic grad-text")}
                       initial={reduce ? false : { y: "105%" }} animate={{ y: "0%" }}
                       transition={{ duration: 0.95, delay: 0.08 + i * 0.045, ease }}>{t.w}</motion.span>&nbsp;
                   </span>
@@ -91,12 +92,15 @@ export default function HeroCarousel({ slides = [] }) {
                 className="mt-7 flex flex-col gap-7 md:flex-row md:items-end md:justify-between md:gap-14">
                 <p className="t-lede max-w-[44ch] text-white/75">{slide.text}</p>
                 {slide.ctaHref && (
-                  <Link href={slide.ctaHref} className="group inline-flex shrink-0 items-center gap-4 self-start text-[15px] font-[600] text-white md:self-auto">
-                    <span className="flex size-14 items-center justify-center rounded-full border border-white/35 transition-all duration-500 group-hover:scale-110 group-hover:border-gold-bright group-hover:bg-gold-bright group-hover:text-ink">
-                      <ArrowRight className="size-5" />
-                    </span>
-                    {slide.ctaLabel || "Find out more"}
-                  </Link>
+                  <div className="flex shrink-0 flex-wrap items-center gap-3">
+                    <Link href={slide.ctaHref} className="btn btn-gold btn-lg group">
+                      {slide.ctaLabel || "Find out more"} <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
+                    </Link>
+                    <Link href="/gallery" className="btn btn-glass btn-lg backdrop-blur-md">
+                      <span className="flex size-6 items-center justify-center rounded-full bg-white/15"><svg viewBox="0 0 24 24" className="size-3" fill="currentColor"><path d="M8 5v14l11-7z" /></svg></span>
+                      See life at GOG
+                    </Link>
+                  </div>
                 )}
               </motion.div>
             </motion.div>

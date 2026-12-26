@@ -33,12 +33,12 @@
     {
       "day": 3,
       "hour": 18,
-      "minute": 0,
+      "minute": 30,
       "minutes": 90,
       "dayName": "Wednesday",
-      "label": "6:00pm",
+      "label": "6:30pm",
       "name": "Midweek Service",
-      "time": "6:00",
+      "time": "6:30",
       "meridiem": "PM",
       "description": "Bible study and prayer every Wednesday — at Glory House and online on Zoom, Facebook and YouTube.",
       "image": "/media/images/hero-3.jpg"

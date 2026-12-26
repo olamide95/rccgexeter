@@ -4,7 +4,12 @@ export const cn = (...c) => c.filter(Boolean).join(" ");
 
 /** Small uppercase eyebrow. */
 export function Label({ children, tone = "gold", className = "" }) {
-  const tones = { gold: "text-gold", bright: "text-gold-bright", light: "text-white/55", muted: "text-graphite" };
+  // Figma-style pill eyebrow: a dot and uppercase text on a soft tint
+  if (tone === "gold" || tone === "bright" || tone === "violet") {
+    const t = { gold: "", bright: "on-dark", violet: "violet" }[tone];
+    return <p className={className}><span className={cn("pill-eyebrow", t)}>{children}</span></p>;
+  }
+  const tones = { light: "text-white/55", muted: "text-graphite" };
   return <p className={cn("t-label", tones[tone], className)}>{children}</p>;
 }
 
@@ -50,7 +55,7 @@ export function SectionHead({ eyebrow, title, intro, dark, action, className = "
       <div className={cn(center ? "md:col-span-12 text-center" : intro || action ? "md:col-span-7" : "md:col-span-12")}>
         <Label tone={dark ? "bright" : "gold"}>{eyebrow}</Label>
         <h2 className={cn("t-display mt-5 text-[clamp(34px,4.4vw,64px)]", dark ? "text-white" : "text-ink", center && "mx-auto max-w-[18ch]")}>
-          {typeof title === "string" ? <Rich text={title} emClass={dark ? "text-gold-bright" : "text-gold"} /> : title}
+          {typeof title === "string" ? <Rich text={title} emClass="grad-text" /> : title}
         </h2>
       </div>
       {(intro || action) && !center ? (

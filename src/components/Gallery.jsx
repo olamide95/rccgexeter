@@ -27,7 +27,7 @@ export default function Gallery({ items = [], feature = false }) {
           return (
             <button key={g.id || i} type="button" onClick={() => setOpen(i)} aria-label={`Open ${g.caption}`} data-anim=""
               style={{ transitionDelay: `${(i % 4) * 0.05}s` }}
-              className={`group relative overflow-hidden rounded-[2px] text-left ${big ? "col-span-2 row-span-2" : ""} ${tall ? "row-span-2" : ""}`}>
+              className={`group relative overflow-hidden rounded-[22px] text-left ${big ? "col-span-2 row-span-2" : ""} ${tall ? "row-span-2" : ""}`}>
               <Media src={g.src} className="size-full" imgClassName="transition-transform duration-[900ms] ease-[cubic-bezier(.2,.8,.2,1)] group-hover:scale-105" />
               <span className="absolute inset-0 bg-gradient-to-t from-ink/80 via-transparent to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
               <span className="absolute bottom-4 left-4 right-14 translate-y-2 text-[14px] text-white opacity-0 transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100">{g.caption}</span>
@@ -44,7 +44,7 @@ export default function Gallery({ items = [], feature = false }) {
           <button type="button" aria-label="Previous" onClick={() => setOpen((open - 1 + items.length) % items.length)} className="absolute left-6 top-1/2 hidden size-12 -translate-y-1/2 items-center justify-center rounded-full border border-white/20 text-white hover:bg-white hover:text-ink md:flex"><ArrowLeft className="size-5" /></button>
           <button type="button" aria-label="Next" onClick={() => setOpen((open + 1) % items.length)} className="absolute right-6 top-1/2 hidden size-12 -translate-y-1/2 items-center justify-center rounded-full border border-white/20 text-white hover:bg-white hover:text-ink md:flex"><ArrowRight className="size-5" /></button>
           <figure className="w-full max-w-5xl">
-            <Media src={items[open]?.src} className="aspect-[3/2] w-full rounded-[2px]" />
+            <Media src={items[open]?.src} className="aspect-[3/2] w-full rounded-[22px]" />
             <figcaption className="mt-5 flex justify-between text-[14px] text-white/70">
               <span>{items[open]?.caption}</span>
               <span className="t-figure text-white/40">{open + 1} / {items.length}</span>

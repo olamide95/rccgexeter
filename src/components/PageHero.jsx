@@ -10,7 +10,7 @@ export default function PageHero({ crumb, heading, lede, image, aside }) {
       <div className="container-grid relative grid gap-x-12 gap-y-10 py-20 md:grid-cols-12 md:py-28">
         <div className="md:col-span-7">
           <Label tone="bright">{crumb}</Label>
-          <RiseTitle text={heading} className="t-display mt-6 text-[clamp(40px,7vw,86px)] text-white" emClass="italic text-white/75" />
+          <RiseTitle text={heading} className="t-display mt-6 text-[clamp(40px,7vw,86px)] text-white" emClass="italic grad-text" />
         </div>
         <div className="md:col-span-5 md:self-end" data-anim="">
           {lede ? <p className="t-lede max-w-[48ch] text-white/70">{lede}</p> : null}

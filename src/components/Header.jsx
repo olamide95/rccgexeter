@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import BrandMark from "./BrandMark";
 import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
 import { ChevronDown, Menu, X } from "lucide-react";
@@ -44,7 +45,7 @@ export default function Header({ site, media = {} }) {
             <p className="text-white/55">
               <span className="text-white">Sunday 10:00am</span>
               <span className="mx-2.5 text-white/25">·</span>
-              <span className="text-white">Wednesday 6:00pm</span>
+              <span className="text-white">Wednesday 6:30pm</span>
               <span className="ml-2.5 hidden text-white/45 sm:inline">— {site?.venue}, {site?.address1}</span>
             </p>
             <div className="hidden items-center gap-5 text-white/50 md:flex">
@@ -58,10 +59,15 @@ export default function Header({ site, media = {} }) {
 
         {/* main bar */}
         <div className={cn("relative border-b border-white/10 transition-colors duration-500", clear ? "bg-transparent" : "bg-ink/95 backdrop-blur-xl")}>
-          <div className="container-grid flex h-[74px] items-center justify-between gap-6">
+          <div className="container-grid flex h-[84px] items-center justify-between gap-6">
             <Link href="/" aria-label={`${site?.name || "RCCG Glory of God Parish"} — home`} className="shrink-0">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/brand/logo-white.png" alt={site?.name || "RCCG Glory of God Parish, Exeter"} className="h-[42px] w-auto" />
+              <span className="flex items-center gap-3">
+                <BrandMark height={62} />
+                <span className="hidden flex-col leading-tight text-white 2xl:flex">
+                  <span className="text-[14px] font-[700]">Glory of God Parish</span>
+                  <span className="text-[11px] font-[600] uppercase tracking-[.2em] text-white/55">Exeter · UK</span>
+                </span>
+              </span>
             </Link>
 
             <nav aria-label="Primary" className="hidden lg:block">
@@ -183,8 +189,7 @@ function AdminBar({ site }) {
     <header className="bg-ink">
       <div className="container-grid flex h-16 items-center justify-between">
         <Link href="/" className="flex items-center gap-3">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/brand/logo-white.png" alt={site?.name} className="h-9 w-auto" />
+          <BrandMark height={40} />
         </Link>
         <Link href="/" className="text-[13.5px] text-white/60 hover:text-white">Back to the website</Link>
       </div>

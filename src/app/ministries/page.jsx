@@ -16,7 +16,7 @@ export default async function MinistriesPage() {
           {c.ministries.map((m, i) => <MinistryCard key={m.slug} item={m} index={i} />)}
         </div>
       </section>
-      <CtaBand title={<>Not sure where <em className="text-gold-bright">you fit?</em></>}
+      <CtaBand title={<>Not sure where <em className="grad-text">you fit?</em></>}
         text="Tell us a little about yourself and we will point you to the ministry that suits you best." label="Talk to us" href="/contact" />
     </>
   );

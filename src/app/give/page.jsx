@@ -44,7 +44,7 @@ export default async function GivePage() {
           </div>
         </div>
       </section>
-      <CtaBand title={<>Questions about giving <em className="text-gold-bright">or Gift Aid?</em></>}
+      <CtaBand title={<>Questions about giving <em className="grad-text">or Gift Aid?</em></>}
         text="The parish office will gladly help with standing orders, Gift Aid declarations and receipts." label="Ask the parish office" href="/contact" />
     </>
   );
