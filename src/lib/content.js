@@ -17,7 +17,7 @@ const LIST_DOCS = new Set(["ministries", "events", "sermons", "gallery", "team",
 const EMPTY = (name) => (LIST_DOCS.has(name) ? [] : {});
 
 /* ── local JSON fallback, used until Firebase credentials are set ── */
-function readLocal(name) {
+export function readLocal(name) {
   try {
     return JSON.parse(fs.readFileSync(path.join(CONTENT_DIR, `${name}.json`), "utf8"));
   } catch {

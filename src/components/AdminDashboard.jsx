@@ -106,6 +106,21 @@ export default function AdminDashboard({ email, local }) {
 
   const newCount = requests.filter((r) => r.status === "new").length;
 
+  const [applying, setApplying] = useState("");
+  async function applyUpdate() {
+    if (!confirm("Apply the latest website update? This puts the new photos in place and sets Wednesday Bible study to 6:30pm. Your own text and uploaded photos are kept.")) return;
+    setApplying("Applying…");
+    try {
+      const res = await fetch("/api/admin/apply-update", { method: "POST" });
+      const out = await res.json();
+      if (!res.ok) throw new Error(out.error || "Could not apply the update");
+      setApplying(out.changed.length ? `Done — updated ${out.changed.join(", ")}.` : "Already up to date.");
+      if (tab !== "prayer") switchTab(tab);
+    } catch (err) {
+      setApplying(err.message);
+    }
+  }
+
   return (
     <>
       <div style={{ display: "flex", justifyContent: "space-between", gap: "1rem", flexWrap: "wrap", alignItems: "baseline" }}>
@@ -116,7 +131,11 @@ export default function AdminDashboard({ email, local }) {
             Signed in as {email}{local ? " — local preview mode" : ""}
           </p>
         </div>
-        {!local && <button className="btn btn-glass" onClick={logout}>Sign Out</button>}
+        <div style={{ display: "flex", gap: ".6rem", alignItems: "center", flexWrap: "wrap" }}>
+          {applying ? <span className="note">{applying}</span> : null}
+          <button className="btn btn-gold btn-sm" onClick={applyUpdate} title="Puts the new photos in place and sets Wednesday Bible study to 6:30pm">Apply latest update</button>
+          {!local && <button className="btn btn-glass" onClick={logout}>Sign Out</button>}
+        </div>
       </div>
 
       <div className="tabs">

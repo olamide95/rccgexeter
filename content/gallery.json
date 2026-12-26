@@ -1,92 +1,122 @@
 [
   {
     "id": "g-01",
-    "src": "/media/images/g-01.jpg",
+    "src": "/media/images/gal-01.jpg",
     "caption": "Praise and worship"
   },
   {
     "id": "g-02",
-    "src": "/media/images/g-02.jpg",
-    "caption": "Old School Sunday"
+    "src": "/media/images/gal-02.jpg",
+    "caption": "The choir"
   },
   {
     "id": "g-03",
-    "src": "/media/images/g-03.jpg",
-    "caption": "Cultural Sunday — one family"
+    "src": "/media/images/gal-03.jpg",
+    "caption": "Cultural Sunday — family"
   },
   {
     "id": "g-04",
-    "src": "/media/images/g-04.jpg",
-    "caption": "Worship team"
+    "src": "/media/images/gal-04.jpg",
+    "caption": "Children's church"
   },
   {
     "id": "g-05",
-    "src": "/media/images/g-05.jpg",
-    "caption": "Welcome at Glory House"
+    "src": "/media/images/gal-05.jpg",
+    "caption": "Old School Sunday"
   },
   {
     "id": "g-06",
-    "src": "/media/images/g-06.jpg",
-    "caption": "Cultural Sunday"
-  },
-  {
-    "id": "g-07",
-    "src": "/media/images/g-07.jpg",
-    "caption": "Ministers in praise"
-  },
-  {
-    "id": "g-08",
-    "src": "/media/images/g-08.jpg",
-    "caption": "Three generations"
-  },
-  {
-    "id": "g-09",
-    "src": "/media/images/g-09.jpg",
+    "src": "/media/images/gal-06.jpg",
     "caption": "Worship evening"
   },
   {
-    "id": "g-10",
-    "src": "/media/images/g-10.jpg",
-    "caption": "Fellowship after service"
+    "id": "g-07",
+    "src": "/media/images/gal-07.jpg",
+    "caption": "Thanksgiving and child dedication"
   },
   {
-    "id": "g-11",
-    "src": "/media/images/g-11.jpg",
+    "id": "g-08",
+    "src": "/media/images/gal-08.jpg",
+    "caption": "Trumpet and praise team"
+  },
+  {
+    "id": "g-09",
+    "src": "/media/images/gal-09.jpg",
     "caption": "Cultural Sunday"
   },
   {
+    "id": "g-10",
+    "src": "/media/images/gal-10.jpg",
+    "caption": "Parish anniversary"
+  },
+  {
+    "id": "g-11",
+    "src": "/media/images/gal-11.jpg",
+    "caption": "Dancing in praise"
+  },
+  {
     "id": "g-12",
-    "src": "/media/images/g-12.jpg",
-    "caption": "Our musicians"
+    "src": "/media/images/gal-12.jpg",
+    "caption": "Three generations"
   },
   {
     "id": "g-13",
-    "src": "/media/images/g-13.jpg",
-    "caption": "Worship"
+    "src": "/media/images/gal-13.jpg",
+    "caption": "Thanksgiving celebration"
   },
   {
     "id": "g-14",
-    "src": "/media/images/g-14.jpg",
-    "caption": "Old School Sunday"
+    "src": "/media/images/gal-14.jpg",
+    "caption": "Women in worship"
   },
   {
     "id": "g-15",
-    "src": "/media/images/g-15.jpg",
-    "caption": "On the keys"
+    "src": "/media/images/gal-15.jpg",
+    "caption": "Cultural Sunday"
   },
   {
     "id": "g-16",
-    "src": "/media/images/g-16.jpg",
-    "caption": "Old School Sunday"
+    "src": "/media/images/gal-16.jpg",
+    "caption": "Children dancing"
   },
   {
     "id": "g-17",
-    "src": "/media/images/g-17.jpg",
-    "caption": "In the word"
+    "src": "/media/images/gal-17.jpg",
+    "caption": "Old School Sunday"
   },
   {
     "id": "g-18",
-    "src": "/media/images/g-18.jpg",
-    "caption": "Prayer"
+    "src": "/media/images/gal-18.jpg",
+    "caption": "Worship team"
+  },
+  {
+    "id": "g-19",
+    "src": "/media/images/gal-19.jpg",
+    "caption": "Thanksgiving Sunday"
+  },
+  {
+    "id": "g-20",
+    "src": "/media/images/gal-20.jpg",
+    "caption": "Cultural Sunday"
+  },
+  {
+    "id": "g-21",
+    "src": "/media/images/gal-21.jpg",
+    "caption": "In the Word"
+  },
+  {
+    "id": "g-22",
+    "src": "/media/images/gal-22.jpg",
+    "caption": "Old School Sunday"
+  },
+  {
+    "id": "g-23",
+    "src": "/media/images/gal-23.jpg",
+    "caption": "Children ministering"
+  },
+  {
+    "id": "g-24",
+    "src": "/media/images/gal-24.jpg",
+    "caption": "Sunday service"
   }
 ]

@@ -7,7 +7,7 @@
     "title": "Sunday worship service",
     "body": "Praise, worship and the word at Glory House, 37 Northernhay Street. Sunday School 10:00–10:45am.",
     "time": "10:00am",
-    "image": "/media/images/g-03.jpg"
+    "image": "/media/images/p-svc-sunday.jpg"
   },
   {
     "id": "ev-thanks",
@@ -17,7 +17,7 @@
     "title": "Thanksgiving service",
     "body": "Every first Sunday of the month — a whole-parish celebration of God's faithfulness.",
     "time": "10:00am",
-    "image": "/media/images/g-02.jpg"
+    "image": "/media/images/p-ev-thanks.jpg"
   },
   {
     "id": "ev-wed",
@@ -27,7 +27,7 @@
     "title": "Midweek service",
     "body": "Bible study and prayer at Glory House and online — Zoom 759 294 3088, Facebook and YouTube.",
     "time": "6:30pm",
-    "image": "/media/images/g-09.jpg"
+    "image": "/media/images/p-svc-midweek.jpg"
   },
   {
     "id": "ev-vigil",
@@ -37,7 +37,7 @@
     "title": "Monthly night vigil",
     "body": "A night of prayer and worship, online on Zoom.",
     "time": "10:00pm – 1:00am",
-    "image": "/media/images/g-01.jpg"
+    "image": "/media/images/p-slide-prayer.jpg"
   },
   {
     "id": "ev-anniv",
@@ -47,7 +47,7 @@
     "title": "Parish anniversary",
     "body": "Each October we celebrate God's faithfulness to Glory of God Parish, Exeter — 2026 marks 18 years.",
     "time": "Weekend",
-    "image": "/media/images/g-10.jpg"
+    "image": "/media/images/p-ev-anniv.jpg"
   },
   {
     "id": "ev-fol",
@@ -57,6 +57,6 @@
     "title": "Festival of Life",
     "body": "The RCCG UK's Festival of Life, held twice a year, impacting lives and transforming communities.",
     "time": "See announcements",
-    "image": "/media/images/g-04.jpg"
+    "image": "/media/images/p-ev-festival.jpg"
   }
 ]

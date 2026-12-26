@@ -26,7 +26,7 @@
         "text": "Praise, worship and the word every Sunday, with Sunday School, children's and youth church, and Thanksgiving on the first Sunday of the month.",
         "ctaLabel": "Service times",
         "ctaHref": "/#services",
-        "image": "/media/images/hero-2.jpg"
+        "image": "/media/images/p-slide-family.jpg"
       },
       {
         "kicker": "Live on Zoom, Facebook & YouTube",
@@ -34,7 +34,7 @@
         "text": "Join our Sunday and Wednesday services online — Zoom meeting ID 759 294 3088 — or catch up on YouTube.",
         "ctaLabel": "Watch live",
         "ctaHref": "/live",
-        "image": "/media/images/hero-3.jpg"
+        "image": "/media/images/p-slide-live.jpg"
       },
       {
         "kicker": "24/7 prayer line",
@@ -42,7 +42,7 @@
         "text": "Our prayer support team stands ready day and night. Call +44 (0) 758 6652 533 or send a request.",
         "ctaLabel": "Send a prayer request",
         "ctaHref": "/prayer",
-        "image": "/media/images/hero-4.jpg"
+        "image": "/media/images/p-slide-prayer.jpg"
       }
     ]
   },
@@ -61,19 +61,19 @@
         "label": "Vision",
         "title": "To make heaven.",
         "body": "To accomplish this, holiness will be our lifestyle.",
-        "image": "/media/images/g-01.jpg"
+        "image": "/media/images/p-mandate-heaven.jpg"
       },
       {
         "label": "Mission",
         "title": "To take as many people with us.",
         "body": "We reach out in love to everyone in Exeter and beyond with the good news of Jesus Christ.",
-        "image": "/media/images/g-03.jpg"
+        "image": "/media/images/p-mandate-people.jpg"
       },
       {
         "label": "Mission",
         "title": "To have a member of RCCG in every family of all nations.",
         "body": "We plant churches within five minutes' driving distance in every city and town of developed countries, and pursue this until every nation is reached for the Lord Jesus Christ.",
-        "image": "/media/images/g-10.jpg"
+        "image": "/media/images/p-mandate-family.jpg"
       }
     ],
     "values": [
@@ -239,19 +239,19 @@
         "title": "The house of God",
         "body": "Keeping Glory House open and running for worship, prayer and fellowship every week.",
         "tag": "Worship",
-        "image": "/media/images/g-04.jpg"
+        "image": "/media/images/p-give-house.jpg"
       },
       {
         "title": "Meeting needs in Exeter",
         "body": "Our commission to meet the physical needs of the people of Exeter and its environs.",
         "tag": "Outreach",
-        "image": "/media/images/g-07.jpg"
+        "image": "/media/images/p-mandate-people.jpg"
       },
       {
         "title": "The next generation",
         "body": "Sunday School, children's and youth ministries that raise young people in the way of the Lord.",
         "tag": "Children & youth",
-        "image": "/media/images/g-06.jpg"
+        "image": "/media/images/p-give-gen.jpg"
       }
     ]
   },
@@ -287,28 +287,28 @@
       "body": "Our doors are always open. Find out what to expect on a Sunday, how to find us and our free bus pickup around Exeter.",
       "tag": "Plan your visit",
       "href": "/contact",
-      "image": "/media/images/g-07.jpg"
+      "image": "/media/images/p-step-new.jpg"
     },
     {
       "title": "Become a member",
       "body": "A friendly, welcoming and diverse parish where everyone is treated with respect — we would love you to belong.",
       "tag": "Membership",
       "href": "/about#next-steps",
-      "image": "/media/images/g-08.jpg"
+      "image": "/media/images/p-step-member.jpg"
     },
     {
       "title": "Baptismal classes",
       "body": "Classes for those seeking baptism, covering the fundamental beliefs of the Christian faith, with written manuals provided.",
       "tag": "Baptism",
       "href": "/about#next-steps",
-      "image": "/media/images/g-05.jpg"
+      "image": "/media/images/p-step-baptism.jpg"
     },
     {
       "title": "Need prayer?",
       "body": "Our 24/7 prayer support team is ready to pray with you. Leave a request or call the prayer line any time.",
       "tag": "Prayer",
       "href": "/prayer",
-      "image": "/media/images/g-09.jpg"
+      "image": "/media/images/p-svc-prayer.jpg"
     }
   ]
 }

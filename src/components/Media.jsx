@@ -5,7 +5,7 @@
  */
 export default function Media({
   src = "", caption = "", alt = "", className = "", style = {}, imgClassName = "",
-  kenBurns = false, video = false, priority = false, as: Tag = "figure"
+  kenBurns = false, video = false, priority = false, as: Tag = "figure", focus = "50% 28%"
 }) {
   const isVideo = video || /\.(mp4|webm|mov)(\?|$)/i.test(src);
   const positioned = /(^|\s)(absolute|fixed|sticky)(\s|$)/.test(className);
@@ -13,7 +13,7 @@ export default function Media({
     <Tag className={`plate overflow-hidden ${positioned ? "" : "relative"} ${kenBurns ? "kb" : ""} ${className}`} style={{ margin: 0, ...style }}>
       {src && !isVideo && (
         // eslint-disable-next-line @next/next/no-img-element
-        <img src={src} alt={alt || caption} loading={priority ? "eager" : "lazy"}
+        <img src={src} alt={alt || caption} loading={priority ? "eager" : "lazy"} style={{ objectPosition: focus }}
           className={`absolute inset-0 size-full object-cover ${imgClassName}`} />
       )}
       {src && isVideo && (

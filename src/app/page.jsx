@@ -212,7 +212,7 @@ export default async function HomePage() {
         <div className="container-grid">
           <SectionHead eyebrow="Life at Glory House" title="Moments from *our family.*"
             action={<Btn href="/gallery" variant="ink">Open the gallery</Btn>} />
-          <div className="mt-14"><Gallery items={c.gallery.slice(0, 5)} /></div>
+          <div className="mt-14"><Gallery items={c.gallery.slice(0, 10)} /></div>
         </div>
       </section>
 

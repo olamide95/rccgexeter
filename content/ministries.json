@@ -18,14 +18,14 @@
     "title": "Youth Ministry",
     "body": "Where the youth do the ministry — equipping teenagers and young adults to declare and demonstrate the Kingdom of God.",
     "icon": "people",
-    "image": "/media/images/min-youth.jpg"
+    "image": "/media/images/p-min-youth-new.jpg"
   },
   {
     "slug": "childrens-ministry",
     "title": "Children's Ministry",
     "body": "\"Train up a child in the way he should go.\" Bible-based, fun teaching that introduces children to Jesus, alongside Sunday service.",
     "icon": "home",
-    "image": "/media/images/min-children.jpg"
+    "image": "/media/images/p-give-gen.jpg"
   },
   {
     "slug": "sunday-school",
@@ -46,21 +46,21 @@
     "title": "Evangelism & Outreach",
     "body": "Reaching out in love to our community — preaching the good news and meeting the needs of the less privileged.",
     "icon": "heart",
-    "image": "/media/images/g-09.jpg"
+    "image": "/media/images/p-min-outreach.jpg"
   },
   {
     "slug": "prayer-team",
     "title": "Prayer Team",
     "body": "Prayer champions and intercessors who meet weekly to bring the praise and petitions of the church before God.",
     "icon": "cross",
-    "image": "/media/images/min-prayer.jpg"
+    "image": "/media/images/p-svc-prayer.jpg"
   },
   {
     "slug": "choir",
     "title": "Choir Ministry",
     "body": "The Glorious Voices of Exeter — praising God with uplifting, Spirit-filled songs that edify His people.",
     "icon": "music",
-    "image": "/media/images/min-choir.jpg"
+    "image": "/media/images/p-about-choir.jpg"
   },
   {
     "slug": "drama",
